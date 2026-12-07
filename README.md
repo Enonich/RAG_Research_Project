@@ -8,6 +8,14 @@ Everything runs on a single Tesla T4 GPU with small 4-bit open models: Qwen2.5-1
 
 ---
 
+## Research question
+
+> Can an evidence-sufficiency check placed after the first retrieval trigger decomposition *only when needed*, matching the accuracy of always decomposing while using fewer retrieval calls?
+
+The question is the same as in the preliminary study (Sections 1–8 of the notebook). What changed is the scale (1,000 questions over two datasets instead of 100 from one), the addition of a calibrated gate, and the answer: the preliminary study's LLM gate matched the accuracy but saved no calls, while the calibrated gate saves about a third of them.
+
+---
+
 ## Main result
 
 On 1,000 questions (500 HotpotQA, 500 2WikiMultiHopQA), a **calibrated sufficiency gate** matches the accuracy of always decomposing while using **36% fewer retrieval calls** (2.35 vs 3.67 per question). Its accuracy is indistinguishable from an oracle gate that knows whether the gold evidence was retrieved.
