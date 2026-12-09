@@ -1,0 +1,18 @@
+{
+  "hotpotqa": {
+    "threshold": 0.4015504717826843,
+    "calib_balanced_accuracy": 0.5185185185185185,
+    "calib_needs_decomposition": 108,
+    "calib_n": 200,
+    "calib_triggers": 54,
+    "calib_auc_min_similarity": 0.4277375201288245
+  },
+  "2wiki": {
+    "threshold": 0.15550599992275238,
+    "calib_balanced_accuracy": 0.5,
+    "calib_needs_decomposition": 121,
+    "calib_n": 200,
+    "calib_triggers": 0,
+    "calib_auc_min_similarity": 0.4212783763992049
+  }
+}

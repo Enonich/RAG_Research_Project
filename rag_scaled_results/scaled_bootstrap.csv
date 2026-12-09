@@ -1,0 +1,73 @@
+Scope,Comparison,Metric,Diff (A-B),CI low,CI high,CI excludes 0
+hotpotqa,Always-decompose vs Standard RAG,EM,0.036,0.002,0.07,True
+hotpotqa,Always-decompose vs Standard RAG,F1,0.036545728765477015,0.002587870749200521,0.0708525326945374,True
+hotpotqa,Always-decompose vs Standard RAG,Retrieval calls,1.748,1.664,1.836,True
+hotpotqa,Always-decompose + initial vs Standard RAG,EM,0.042,0.014,0.07,True
+hotpotqa,Always-decompose + initial vs Standard RAG,F1,0.05322293455495461,0.025603255532231885,0.0816266669254991,True
+hotpotqa,Always-decompose + initial vs Standard RAG,Retrieval calls,2.748,2.664,2.836,True
+hotpotqa,Similarity-adaptive vs Standard RAG,EM,0.006,-0.006,0.02,False
+hotpotqa,Similarity-adaptive vs Standard RAG,F1,0.007513247164734579,-0.006551475297522209,0.022315108480383067,False
+hotpotqa,Similarity-adaptive vs Standard RAG,Retrieval calls,0.792,0.674,0.916,True
+hotpotqa,Qwen-adaptive vs Standard RAG,EM,0.038,0.014,0.064,True
+hotpotqa,Qwen-adaptive vs Standard RAG,F1,0.04755827516014208,0.02311497550022915,0.07292511530916077,True
+hotpotqa,Qwen-adaptive vs Standard RAG,Retrieval calls,1.896,1.766,2.03,True
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,EM,-0.004,-0.016,0.008,False
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,F1,-0.005664659394812533,-0.019511787462145075,0.007657420188731347,False
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.852,-0.976,-0.732,True
+hotpotqa,Qwen-adaptive vs Always-decompose,EM,0.002,-0.026,0.03,False
+hotpotqa,Qwen-adaptive vs Always-decompose,F1,0.01101254639466506,-0.01562681572388392,0.03816466209089145,False
+hotpotqa,Qwen-adaptive vs Always-decompose,Retrieval calls,0.148,0.024,0.268,True
+hotpotqa,Qwen-adaptive vs Similarity-adaptive,EM,0.032,0.01,0.054,True
+hotpotqa,Qwen-adaptive vs Similarity-adaptive,F1,0.0400450279954075,0.01833150655716832,0.06284776859867935,True
+hotpotqa,Qwen-adaptive vs Similarity-adaptive,Retrieval calls,1.104,0.934,1.272,True
+hotpotqa,Oracle-adaptive vs Qwen-adaptive,EM,0.01,-0.002,0.024,False
+hotpotqa,Oracle-adaptive vs Qwen-adaptive,F1,0.010402413452033946,-0.0021988982896715345,0.023651384175859973,False
+hotpotqa,Oracle-adaptive vs Qwen-adaptive,Retrieval calls,-0.5,-0.634,-0.368,True
+2wiki,Always-decompose vs Standard RAG,EM,-0.008,-0.04,0.024,False
+2wiki,Always-decompose vs Standard RAG,F1,0.006911325562409154,-0.023924626621114237,0.03786513576963105,False
+2wiki,Always-decompose vs Standard RAG,Retrieval calls,1.592,1.52,1.666,True
+2wiki,Always-decompose + initial vs Standard RAG,EM,-0.01,-0.036,0.014,False
+2wiki,Always-decompose + initial vs Standard RAG,F1,0.0020334582687209063,-0.022795457062613555,0.02672191136423732,False
+2wiki,Always-decompose + initial vs Standard RAG,Retrieval calls,2.592,2.52,2.666,True
+2wiki,Similarity-adaptive vs Standard RAG,EM,0.0,0.0,0.0,False
+2wiki,Similarity-adaptive vs Standard RAG,F1,0.0,0.0,0.0,False
+2wiki,Similarity-adaptive vs Standard RAG,Retrieval calls,0.0,0.0,0.0,False
+2wiki,Qwen-adaptive vs Standard RAG,EM,-0.004,-0.024,0.016,False
+2wiki,Qwen-adaptive vs Standard RAG,F1,0.00898994158440726,-0.011531701514491656,0.029705840114492656,False
+2wiki,Qwen-adaptive vs Standard RAG,Retrieval calls,2.09,1.98,2.2,True
+2wiki,Qwen-adaptive vs Always-decompose + initial,EM,0.006,-0.008,0.022,False
+2wiki,Qwen-adaptive vs Always-decompose + initial,F1,0.0069564833156863515,-0.006633454916016585,0.020864742103072258,False
+2wiki,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.502,-0.6,-0.408,True
+2wiki,Qwen-adaptive vs Always-decompose,EM,0.004,-0.026,0.034,False
+2wiki,Qwen-adaptive vs Always-decompose,F1,0.0020786160219981066,-0.025766405808663042,0.030545275368885752,False
+2wiki,Qwen-adaptive vs Always-decompose,Retrieval calls,0.498,0.4,0.592,True
+2wiki,Qwen-adaptive vs Similarity-adaptive,EM,-0.004,-0.024,0.016,False
+2wiki,Qwen-adaptive vs Similarity-adaptive,F1,0.00898994158440726,-0.011531701514491656,0.029705840114492656,False
+2wiki,Qwen-adaptive vs Similarity-adaptive,Retrieval calls,2.09,1.98,2.2,True
+2wiki,Oracle-adaptive vs Qwen-adaptive,EM,0.004,-0.01,0.018,False
+2wiki,Oracle-adaptive vs Qwen-adaptive,F1,0.007775472054605182,-0.007118776223003003,0.022854633639752056,False
+2wiki,Oracle-adaptive vs Qwen-adaptive,Retrieval calls,-0.476,-0.604,-0.35,True
+pooled,Always-decompose vs Standard RAG,EM,0.014,-0.01,0.038,False
+pooled,Always-decompose vs Standard RAG,F1,0.021728527163943086,-0.0014451176225760774,0.04481839066960796,False
+pooled,Always-decompose vs Standard RAG,Retrieval calls,1.67,1.615,1.727,True
+pooled,Always-decompose + initial vs Standard RAG,EM,0.016,-0.003,0.035,False
+pooled,Always-decompose + initial vs Standard RAG,F1,0.02762819641183776,0.008955668092938423,0.04630357898661387,True
+pooled,Always-decompose + initial vs Standard RAG,Retrieval calls,2.67,2.615,2.727,True
+pooled,Similarity-adaptive vs Standard RAG,EM,0.003,-0.003,0.01,False
+pooled,Similarity-adaptive vs Standard RAG,F1,0.0037566235823672895,-0.0032757376487611047,0.011157554240191533,False
+pooled,Similarity-adaptive vs Standard RAG,Retrieval calls,0.396,0.337,0.458,True
+pooled,Qwen-adaptive vs Standard RAG,EM,0.017,0.001,0.033,True
+pooled,Qwen-adaptive vs Standard RAG,F1,0.02827410837227467,0.012296604933727142,0.04454053092695648,True
+pooled,Qwen-adaptive vs Standard RAG,Retrieval calls,1.993,1.907,2.079,True
+pooled,Qwen-adaptive vs Always-decompose + initial,EM,0.001,-0.009,0.011,False
+pooled,Qwen-adaptive vs Always-decompose + initial,F1,0.0006459119604369095,-0.009081646977884654,0.010343253802428438,False
+pooled,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.677,-0.757,-0.599,True
+pooled,Qwen-adaptive vs Always-decompose,EM,0.003,-0.017,0.024,False
+pooled,Qwen-adaptive vs Always-decompose,F1,0.006545581208331584,-0.01297104638101121,0.026258201433579795,False
+pooled,Qwen-adaptive vs Always-decompose,Retrieval calls,0.323,0.243,0.401,True
+pooled,Qwen-adaptive vs Similarity-adaptive,EM,0.014,-0.001,0.029,False
+pooled,Qwen-adaptive vs Similarity-adaptive,F1,0.024517484789907378,0.009795025327021659,0.03991876830443198,True
+pooled,Qwen-adaptive vs Similarity-adaptive,Retrieval calls,1.597,1.496,1.696,True
+pooled,Oracle-adaptive vs Qwen-adaptive,EM,0.007,-0.003,0.017,False
+pooled,Oracle-adaptive vs Qwen-adaptive,F1,0.009088942753319564,-0.0006658103835365895,0.0191208764089797,False
+pooled,Oracle-adaptive vs Qwen-adaptive,Retrieval calls,-0.488,-0.58,-0.396,True

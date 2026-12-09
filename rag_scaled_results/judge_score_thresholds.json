@@ -1,0 +1,18 @@
+{
+  "hotpotqa": {
+    "tau": -8.187749991877354,
+    "calib_balanced_accuracy": 0.6906199677938809,
+    "calib_auc": 0.7387278582930756,
+    "eval_auc": 0.7853962457556536,
+    "calib_decompose_rate": 0.445,
+    "agreement_with_generated_decision_at_0": 0.9612244897959183
+  },
+  "2wiki": {
+    "tau": -9.187640796641062,
+    "calib_balanced_accuracy": 0.6776336436865781,
+    "calib_auc": 0.6765352024270321,
+    "eval_auc": 0.7326485568760612,
+    "calib_decompose_rate": 0.62,
+    "agreement_with_generated_decision_at_0": 0.9777777777777777
+  }
+}
