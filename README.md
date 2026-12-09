@@ -73,7 +73,7 @@ All systems are composed exactly from shared, cached components (one initial ret
 | Path | Description |
 |---|---|
 | `RAG_Research_Project_V2.ipynb` | **The notebook for the paper.** Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
-| `results/scaled/` | Result tables from the scaled study: per-question outputs, paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`) and the error analysis (`error_analysis_*.csv`). |
+| `rag_scaled_results/` | Everything the scaled study produced: the cached model outputs (`cache_*.jsonl`), the per-question components and question ids, the fitted thresholds, the summary and per-question tables, the paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`), the error analysis (`error_analysis_*.csv`) and the figures. |
 | `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |
 | `RAG_Research_Paper1_2.docx` | The earlier write-up of the preliminary study (100 HotpotQA questions). |
 
@@ -96,7 +96,7 @@ The notebook was developed in **Google Colab on a Tesla T4 (16 GB)**. Both Qwen 
 
 **Full run (GPU):** open the notebook in Colab with a GPU runtime and run Section 9 from the top. Generating the components takes about 45 minutes per dataset. Every model output is checkpointed to JSON-lines files keyed by question id, so a run resumes after a disconnection.
 
-**Analysis only (no GPU):** with the cached outputs in place, run 9.1 → 9.2 → 9.11 → 9.5 → 9.6 → the second code cell of 9.8 → 9.12 → 9.14. The notebook reads its cache from `MyDrive/rag_scaled_results/` on Google Drive; to use a local folder instead, set `USE_DRIVE = False` (or change `OUT_DIR`) in 9.1.
+**Analysis only (no GPU):** with the cached outputs in place, run 9.1 → 9.2 → 9.11 → 9.5 → 9.6 → the second code cell of 9.8 → 9.12 → 9.14. The cache is the `rag_scaled_results/` folder in this repository. The notebook reads it from `MyDrive/rag_scaled_results/` on Google Drive, so upload the folder there, or point `OUT_DIR` in 9.1 to wherever you put it.
 
 Dependencies (versions known to work together):
 

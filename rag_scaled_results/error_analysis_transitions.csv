@@ -1,0 +1,13 @@
+Dataset,System vs Standard RAG,Both correct,Fixes,Breaks,Both wrong,Net
+hotpotqa,Always-decompose + initial,124,36,15,325,21
+hotpotqa,Qwen-adaptive,128,30,11,331,19
+hotpotqa,Qwen-score-adaptive,136,27,3,334,24
+hotpotqa,Oracle-adaptive,133,30,6,331,24
+2wiki,Always-decompose + initial,92,18,23,367,-5
+2wiki,Qwen-adaptive,101,12,14,373,-2
+2wiki,Qwen-score-adaptive,110,7,5,378,2
+2wiki,Oracle-adaptive,102,13,13,372,0
+pooled,Always-decompose + initial,216,54,38,692,16
+pooled,Qwen-adaptive,229,42,25,704,17
+pooled,Qwen-score-adaptive,246,34,8,712,26
+pooled,Oracle-adaptive,235,43,19,703,24
