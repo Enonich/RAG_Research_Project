@@ -72,6 +72,7 @@ All systems are composed exactly from shared, cached components (one initial ret
 
 | Path | Description |
 |---|---|
+| `Evidence_Adaptive_Retrieval_Paper.docx` | **The paper.** |
 | `RAG_Research_Project_V2.ipynb` | **The notebook for the paper.** Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
 | `rag_scaled_results/` | Everything the scaled study produced: the cached model outputs (`cache_*.jsonl`), the per-question components and question ids, the fitted thresholds, the summary and per-question tables, the paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`), the error analysis (`error_analysis_*.csv`) and the figures. |
 | `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |
