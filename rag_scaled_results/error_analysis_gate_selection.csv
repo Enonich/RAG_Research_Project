@@ -1,0 +1,7 @@
+Dataset,Questions,N,Decomposition would fix,Decomposition would break,Net effect of decomposing
+hotpotqa,accepted by calibrated gate,259,9,12,-3
+hotpotqa,decomposed by calibrated gate,241,27,3,24
+2wiki,accepted by calibrated gate,235,11,18,-7
+2wiki,decomposed by calibrated gate,265,7,5,2
+pooled,accepted by calibrated gate,494,20,30,-10
+pooled,decomposed by calibrated gate,506,34,8,26

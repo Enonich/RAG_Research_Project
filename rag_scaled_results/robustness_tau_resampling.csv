@@ -1,0 +1,11 @@
+Dataset,Quantity,Median,2.5%,97.5%
+hotpotqa,tau,-8.156353000944364,-11.625368716559024,4.12346284494267
+hotpotqa,EM,0.322,0.31,0.326
+hotpotqa,Retrieval calls,2.325,1.78,3.066049999999999
+hotpotqa,Decomposition rate,0.483,0.288,0.7513499999999996
+hotpotqa,Share of resamples with EM >= Always+initial EM - 1 point,1.0,,
+2wiki,tau,-9.125182222276635,-9.407983753966073,-0.7499762505292893
+2wiki,EM,0.234,0.232,0.236
+2wiki,Retrieval calls,2.38,2.3355,3.014
+2wiki,Decomposition rate,0.534,0.5158,0.776
+2wiki,Share of resamples with EM >= Always+initial EM - 1 point,1.0,,

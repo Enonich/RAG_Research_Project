@@ -1,6 +1,6 @@
 # Project Description
 
-## Evidence-Adaptive Question Decomposition for Multi-Hop Retrieval-Augmented Generation
+## Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated Sufficiency Gating for Adaptive Query Decomposition in RAG Systems
 
 ### Overview
 
@@ -8,61 +8,75 @@ Retrieval-augmented generation (RAG) systems often fail on **multi-hop questions
 
 **Question decomposition** is a common fix. It splits the question into sub-questions and retrieves evidence for each one in turn. Doing this for every question is expensive, though, because many questions can already be answered from the first retrieval. This project asks whether a RAG system can **judge whether its first retrieval is sufficient, and decompose only when it is not**.
 
+### Research question
+
+Can an evidence-sufficiency check placed after the first retrieval trigger decomposition only when needed, matching the accuracy of always decomposing while using fewer retrieval calls?
+
+The project ran in two stages with the same question:
+
+1. **Preliminary study:** 100 HotpotQA questions, four systems and a gold-label oracle. An LLM judge matched the accuracy of always decomposing but saved no retrieval calls, and a similarity gate barely triggered.
+2. **Scaled study (reported in the paper):** 1,000 questions over two datasets, six systems plus an oracle, and a new **calibrated** gate. This stage answers the question: yes, with calibration.
+
 ### Objectives
 
-1. Measure how much question decomposition improves multi-hop QA over standard single-pass RAG.
-2. Design and compare two **evidence-sufficiency gates** for deciding when to decompose:
-   - a lightweight gate based on retrieval similarity scores, with its threshold calibrated on held-out data;
-   - an LLM judge (Qwen2.5-7B-Instruct) that reads the retrieved evidence and returns a structured `SUFFICIENT`/`INSUFFICIENT` decision with reasons.
-3. Find out whether an adaptive system can match always-decompose accuracy with fewer retrieval calls, and compare it with a gold-label oracle that represents a perfect gate.
+1. Measure how much question decomposition improves multi-hop QA over single-step RAG, on more than one dataset.
+2. Compare three **evidence-sufficiency gates** for deciding when to decompose:
+   - a similarity gate, with its threshold calibrated on training questions;
+   - a generated verdict, where Qwen2.5-7B-Instruct writes `SUFFICIENT` or `INSUFFICIENT`;
+   - a calibrated score from the same judge: the log-probability margin between the two labels, with a threshold fitted on training questions.
+3. Find out whether an adaptive system can match always-decompose accuracy with fewer retrieval calls, and compare it with an oracle gate that knows whether the gold evidence was retrieved.
+4. Test how robust the result is, and analyse where the remaining errors come from.
 
 ### Methodology
 
-- **Dataset:** HotpotQA, distractor setting. Each question comes with 10 Wikipedia paragraphs (2 gold, 8 distractors). 30 training questions are used for calibration and 100 validation questions for evaluation, all sampled with a fixed seed.
-- **Retrieval:** dense retrieval of the top-3 paragraphs using MiniLM-L6-v2 embeddings and a FAISS inner-product index.
-- **Generation:** Qwen2.5-1.5B-Instruct, quantised to 4-bit, answers from the retrieved context, decomposes questions with few-shot prompting, and rewrites follow-up sub-questions into standalone queries. For example, "What was the nationality of *that character*?" becomes "What nationality was *Otto von Bismarck*?", using only the evidence already retrieved.
-- **Systems compared:** Standard RAG, Always-decompose RAG, Similarity-adaptive RAG, Qwen-adaptive RAG, and a Gold-evidence oracle.
+- **Datasets:** HotpotQA (distractor setting) and 2WikiMultiHopQA, 500 validation questions each for evaluation and 200 training questions each for calibration, sampled with seed 42. Each question comes with about ten candidate paragraphs.
+- **Retrieval:** dense retrieval of the top-3 paragraphs with all-MiniLM-L6-v2 embeddings.
+- **Generation:** Qwen2.5-1.5B-Instruct (4-bit) answers, decomposes questions (at most six sub-questions) and rewrites each follow-up into a standalone query from the evidence so far.
+- **Systems compared:** Standard RAG, Always-decompose, Always-decompose + initial, Similarity-adaptive, Qwen-adaptive (generated verdict), Qwen-score-adaptive (calibrated), and an Oracle-adaptive reference. All systems are composed exactly from shared, cached components, so they differ only in the gate's decision.
 - **Evaluation:**
-  - Exact Match and token F1 for answers.
-  - Paragraph-level evidence recall and precision against HotpotQA's supporting facts.
-  - Retrieval calls per question as the cost measure.
-  - Paired bootstrap 95% confidence intervals, 20,000 resamples.
-  - A manual answerability audit of the calibration set to score each gate's decisions directly.
-  - Question-level error analysis that separates retrieval failures from answer-generation failures.
+  - Exact Match and token F1, plus a lenient answer-containment metric.
+  - Paragraph-level evidence recall against the gold supporting paragraphs.
+  - Cost: retrieval calls per question, plus one 7B judge call for the LLM gates.
+  - Gate accuracy: sensitivity, specificity and balanced accuracy against the incomplete-evidence label.
+  - Paired bootstrap 95% confidence intervals, 20,000 resamples, stratified by dataset.
+  - Robustness: question subsets, the lenient metric, threshold variants, 300 threshold resamples and cross-dataset transfer.
+  - Error analysis: errors by evidence completeness, fixes and breaks relative to Standard RAG, and case studies.
 
-### Key Results
+### Key Results (1,000 questions)
 
-| System | EM | F1 | Evidence recall | Retrieval calls |
+| System | HotpotQA EM | 2Wiki EM | Pooled EM | Retrieval calls |
 |---|---|---|---|---|
-| Standard RAG | 0.22 | 0.35 | 0.69 | 1.00 |
-| Always-decompose RAG | 0.40 | 0.50 | 0.83 | 2.87 |
-| Similarity-adaptive RAG | 0.27 | 0.39 | 0.69 | 1.17 |
-| Qwen-adaptive RAG | 0.38 | 0.51 | 0.84 | 3.05 |
-| Gold-evidence oracle | 0.37 | 0.48 | 0.85 | 2.01 |
+| Standard RAG | 0.278 | 0.230 | 0.254 | 1.00 |
+| Always-decompose + initial | 0.320 | 0.220 | 0.270 | 3.67 |
+| Similarity-adaptive | 0.284 | 0.230 | 0.257 | 1.40 |
+| Qwen-adaptive (generated verdict) | 0.316 | 0.226 | 0.271 | 2.99 |
+| **Qwen-score-adaptive (calibrated)** | **0.326** | **0.234** | **0.280** | **2.35** |
+| Oracle-adaptive (reference) | 0.326 | 0.230 | 0.278 | 2.51 |
 
-- **Decomposition gives a large, statistically significant gain:** +18 EM points over Standard RAG, 95% CI [+9, +27].
-- **Retrieval similarity cannot tell whether evidence is sufficient.** Its ROC AUC was about 0.6, close to chance, and the similarity-adaptive system did not significantly beat Standard RAG.
-- **The LLM judge keeps the accuracy of decomposition** and is statistically indistinguishable from both Always-decompose and the oracle. It is also far more reliable than the similarity gate (balanced accuracy 0.69 vs 0.56, precision 0.92). However, it is too cautious: it flagged 73% of questions as insufficient, so it did **not** save any retrieval calls.
-- **The oracle shows what a well-calibrated gate could achieve:** the same accuracy with about **30% fewer retrieval calls**.
-- **Retrieval is no longer the main source of error.** More than half of the remaining wrong answers already had all the gold evidence in context. The answer-generation step is now the limiting factor.
+- **The calibrated gate matches always decomposing with 36% fewer retrieval calls** (+1.0 EM points [−0.4, +2.4]; 2.35 vs 3.67 calls), and its accuracy is indistinguishable from the oracle's.
+- **It has the largest gain over Standard RAG:** +2.6 EM points [+1.4, +3.9]. The generated verdict's gain is smaller and only just significant (+1.7 [+0.1, +3.3]); always decomposing is not significant. All significant gains come from HotpotQA.
+- **The generated verdict over-decomposes.** Its specificity is 0.35–0.51 and it saves only 18.5% of calls. Fitting a threshold on the judge's score, not the score alone, is what saves cost.
+- **The similarity gate carries no useful signal.**
+- **The result is robust:** it holds under the lenient metric, transfers between datasets, and holds in all 300 threshold resamples, with savings of 16–52%.
+- **The answer model is now the bottleneck.** Decomposition turns retrieval errors into reading errors: 379 of the calibrated gate's 720 errors occur with every gold paragraph in context.
+- **Small evaluations overstate effects.** The preliminary 100 questions gave +9 to +14 EM points for decomposition; the next 400 give +1.5 to +3.
 
 ### Contributions
 
-- A complete, reproducible multi-hop RAG pipeline that runs on a single consumer-grade GPU (Tesla T4) using 4-bit quantised open-weight models.
-- An evidence-grounded query-rewriting step that resolves references such as "that character" in sub-questions before each retrieval.
-- An empirical comparison of similarity-based and LLM-based sufficiency gates, including direct evaluation against manually labelled answerability.
-- An oracle analysis that measures how much retrieval cost adaptive decomposition could save.
-- Statistical testing and error analysis that separate retrieval failures from generation failures.
+- A scaled, two-dataset evaluation of adaptive question decomposition that runs on a single Tesla T4 GPU with 4-bit open models.
+- A calibrated sufficiency gate: an LLM judge's verdict treated as a score with a threshold fitted on held-out questions, with no new prompts, training or models.
+- Gate-level evaluation against the incomplete-evidence label, an oracle comparison, robustness checks and an error analysis.
+- Exact composition of all systems from shared cached components, so every analysis can be rerun without a GPU.
 
 ### Limitations and Future Work
 
-The study uses a modest sample (100 evaluation questions) and a closed, per-question retrieval pool, so the absolute numbers should be read as indicative. Promising next steps are:
+The answer model has 1.5B parameters, the judge is a 4-bit 7B model, and each question is answered from about ten candidate paragraphs rather than an open corpus. Promising next steps are:
 
-- calibrating the LLM judge's confidence so it stops on more answerable questions;
-- counting LLM inference calls and latency alongside retrieval calls;
-- scaling to the full HotpotQA validation set and to open-corpus retrieval;
-- using a stronger answer generator to recover the errors made despite complete evidence.
+- testing the gate on MuSiQue and in open-domain retrieval;
+- pairing it with a stronger answer model, which the error analysis suggests would help most;
+- decomposing only the missing hop the judge identifies;
+- reporting cost in tokens and latency as well as calls.
 
 ### Tools and Technologies
 
-Python · PyTorch · Hugging Face Transformers, Datasets and bitsandbytes · Sentence-Transformers · FAISS · pandas · NumPy · scikit-learn · Google Colab (Tesla T4)
+Python · PyTorch · Hugging Face Transformers, Datasets and bitsandbytes · Sentence-Transformers · pandas · NumPy · scikit-learn · Google Colab (Tesla T4)

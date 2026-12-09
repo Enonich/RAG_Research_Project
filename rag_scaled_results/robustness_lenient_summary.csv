@@ -1,0 +1,22 @@
+Dataset,System,EM,Containment,F1,Mean answer tokens,Long answers (>8 tokens)
+hotpotqa,Standard RAG,0.278,0.384,0.39600294079054116,3.48,0.086
+hotpotqa,Always-decompose,0.314,0.428,0.4325486695560181,3.632,0.086
+hotpotqa,Always-decompose + initial,0.32,0.446,0.44922587534549574,3.624,0.082
+hotpotqa,Similarity-adaptive,0.284,0.396,0.4035161879552758,3.596,0.088
+hotpotqa,Qwen-adaptive,0.316,0.44,0.4435612159506832,3.59,0.086
+hotpotqa,Oracle-adaptive,0.326,0.45,0.4539636294027172,3.66,0.09
+hotpotqa,Qwen-score-adaptive,0.326,0.438,0.4492364008964564,3.454,0.08
+2wiki,Standard RAG,0.23,0.314,0.3045849985583732,4.042,0.094
+2wiki,Always-decompose,0.222,0.32,0.3114963241207823,4.028,0.098
+2wiki,Always-decompose + initial,0.22,0.32,0.30661845682709404,4.472,0.11
+2wiki,Similarity-adaptive,0.23,0.314,0.3045849985583732,4.042,0.094
+2wiki,Qwen-adaptive,0.226,0.322,0.3135749401427804,4.478,0.112
+2wiki,Oracle-adaptive,0.23,0.336,0.3213504121973856,4.55,0.112
+2wiki,Qwen-score-adaptive,0.234,0.334,0.32091120603031564,4.448,0.11
+pooled,Standard RAG,0.254,0.349,0.3502939696744572,3.761,0.09
+pooled,Always-decompose,0.268,0.374,0.3720224968384002,3.83,0.092
+pooled,Always-decompose + initial,0.27,0.383,0.3779221660862949,4.048,0.096
+pooled,Similarity-adaptive,0.257,0.355,0.3540505932568245,3.819,0.091
+pooled,Qwen-adaptive,0.271,0.381,0.37856807804673176,4.034,0.099
+pooled,Oracle-adaptive,0.278,0.393,0.3876570208000513,4.105,0.101
+pooled,Qwen-score-adaptive,0.28,0.386,0.38507380346338604,3.951,0.095
