@@ -72,8 +72,9 @@ All systems are composed exactly from shared, cached components (one initial ret
 
 | Path | Description |
 |---|---|
-| `RAG_Research_Project.ipynb` | The notebook. Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
+| `RAG_Research_Project_V2.ipynb` | **The notebook for the paper.** Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
 | `results/scaled/` | Result tables from the scaled study: per-question outputs, paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`) and the error analysis (`error_analysis_*.csv`). |
+| `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |
 | `RAG_Research_Paper1_2.docx` | The earlier write-up of the preliminary study (100 HotpotQA questions). |
 
 Key parts of Section 9:
