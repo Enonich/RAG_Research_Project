@@ -1,0 +1,7 @@
+setting,dataset,Standard RAG abstention rate
+1.5B (scaled study),2wiki,0.122
+1.5B (scaled study),hotpotqa,0.054
+A: 7B reader,2wiki,0.466
+A: 7B reader,hotpotqa,0.27
+B: full 7B,2wiki,0.466
+B: full 7B,hotpotqa,0.27

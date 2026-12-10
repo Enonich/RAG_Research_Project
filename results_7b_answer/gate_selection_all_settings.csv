@@ -1,0 +1,13 @@
+Setting,Dataset,Group,N,Decomposing fixes,Decomposing breaks,Net
+1.5B (scaled study),hotpotqa,gate decomposes,241,27,3,24
+1.5B (scaled study),hotpotqa,gate accepts,259,9,12,-3
+1.5B (scaled study),2wiki,gate decomposes,265,7,5,2
+1.5B (scaled study),2wiki,gate accepts,235,11,18,-7
+A: 7B reader,hotpotqa,gate decomposes,241,41,3,38
+A: 7B reader,hotpotqa,gate accepts,259,14,12,2
+A: 7B reader,2wiki,gate decomposes,265,25,4,21
+A: 7B reader,2wiki,gate accepts,235,22,16,6
+B: full 7B,hotpotqa,gate decomposes,241,37,4,33
+B: full 7B,hotpotqa,gate accepts,259,18,8,10
+B: full 7B,2wiki,gate decomposes,265,24,3,21
+B: full 7B,2wiki,gate accepts,235,27,16,11
