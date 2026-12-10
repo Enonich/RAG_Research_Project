@@ -1,0 +1,22 @@
+Gate,Scope,EM diff,EM 95% CI,EM 90% low,p (non-inferiority),Calls diff,Calls 95% high,Non-inferior,Fewer calls
+Standard RAG,hotpotqa,-8.6,"[-11.6, -5.8]",-11.0,1.0,-1.814,-1.74,False,True
+Standard RAG,2wiki,-7.3999999999999995,"[-10.6, -4.2]",-10.2,0.99955,-2.094,-1.974,False,True
+Standard RAG,pooled,-8.0,"[-10.2, -5.8]",-9.8,1.0,-1.954,-1.883,False,True
+Generated verdict,hotpotqa,-1.6,"[-3.0, -0.2]",-2.8000000000000003,0.32165,-0.53,-0.452,False,True
+Generated verdict,2wiki,0.8,"[-0.8, +2.4]",-0.6,0.0002,-0.406,-0.3199500000000044,True,True
+Generated verdict,pooled,-0.4,"[-1.4, +0.6]",-1.3,0.00215,-0.468,-0.409,True,True
+"Calibrated, 1.5B tau",hotpotqa,-3.0,"[-4.8, -1.2]",-4.6,0.8884,-0.922,-0.83,False,True
+"Calibrated, 1.5B tau",2wiki,-2.8000000000000003,"[-5.2, -0.4]",-4.8,0.76245,-1.21,-1.072,False,True
+"Calibrated, 1.5B tau",pooled,-2.9000000000000004,"[-4.4, -1.4]",-4.2,0.88605,-1.066,-0.981,False,True
+Abstention,hotpotqa,-2.1999999999999997,"[-4.2, -0.2]",-4.0,0.60375,-1.276,-1.178,False,True
+Abstention,2wiki,1.4000000000000001,"[-0.6, +3.4]",-0.2,0.00045,-1.112,-0.984,True,True
+Abstention,pooled,-0.4,"[-1.8, +1.0]",-1.6,0.01585,-1.194,-1.113,True,True
+Calibrated OR abstention,hotpotqa,-1.7999999999999998,"[-3.4, -0.4]",-3.0,0.4376,-0.824,-0.734,False,True
+Calibrated OR abstention,2wiki,0.8,"[-1.0, +2.6]",-0.8,0.00195,-0.852,-0.728,True,True
+Calibrated OR abstention,pooled,-0.5,"[-1.7, +0.7]",-1.5,0.00815,-0.838,-0.76,True,True
+"Calibrated, 7B-refit tau",hotpotqa,-2.0,"[-3.4, -0.6]",-3.2,0.5437,-0.628,-0.544,False,True
+"Calibrated, 7B-refit tau",2wiki,-0.6,"[-2.6, +1.4]",-2.1999999999999997,0.09685,-0.708,-0.59,False,True
+"Calibrated, 7B-refit tau",pooled,-1.3,"[-2.5, -0.1]",-2.3,0.14785,-0.668,-0.597,False,True
+Oracle (reference),hotpotqa,0.2,"[-1.4, +1.8]",-1.0,0.00305,-0.892,-0.794,True,True
+Oracle (reference),2wiki,1.6,"[+0.0, +3.2]",0.4,0.0,-0.472,-0.398,True,True
+Oracle (reference),pooled,0.8999999999999999,"[-0.2, +2.0]",0.0,0.0,-0.682,-0.62,True,True

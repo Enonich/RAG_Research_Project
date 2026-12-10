@@ -1,0 +1,17 @@
+Dataset,Gate,Group,N,Decomposing fixes,Decomposing breaks,Net
+hotpotqa,Calibrated OR abstention,decomposes,272,39,5,34
+hotpotqa,Calibrated OR abstention,accepts,228,12,3,9
+hotpotqa,"Calibrated, 7B-refit tau",decomposes,323,39,6,33
+hotpotqa,"Calibrated, 7B-refit tau",accepts,177,12,2,10
+hotpotqa,"Calibrated, 1.5B tau",decomposes,243,33,5,28
+hotpotqa,"Calibrated, 1.5B tau",accepts,257,18,3,15
+hotpotqa,Abstention,decomposes,153,32,0,32
+hotpotqa,Abstention,accepts,347,19,8,11
+2wiki,Calibrated OR abstention,decomposes,331,45,4,41
+2wiki,Calibrated OR abstention,accepts,169,9,13,-4
+2wiki,"Calibrated, 7B-refit tau",decomposes,365,40,6,34
+2wiki,"Calibrated, 7B-refit tau",accepts,135,14,11,3
+2wiki,"Calibrated, 1.5B tau",decomposes,270,27,4,23
+2wiki,"Calibrated, 1.5B tau",accepts,230,27,13,14
+2wiki,Abstention,decomposes,258,44,0,44
+2wiki,Abstention,accepts,242,10,17,-7

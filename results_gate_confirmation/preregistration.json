@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-12-10T14:30:58+00:00",
+  "questions": {
+    "datasets": [
+      "hotpotqa",
+      "2wiki"
+    ],
+    "split": "validation",
+    "shuffle_seed": 42,
+    "positions": [
+      500,
+      1000
+    ]
+  },
+  "pipeline": "full Qwen2.5-7B-Instruct (4-bit NF4, greedy): answer, decomposition, rewriting, judge; MiniLM-L6-v2 retrieval, top-3; prompts verbatim from RAG_Research_Project_V2.ipynb section 9.3",
+  "thresholds": {
+    "tau_1.5B": {
+      "hotpotqa": -8.187749991877354,
+      "2wiki": -9.187640796641062
+    },
+    "tau_7B": {
+      "hotpotqa": -2.250004455447197,
+      "2wiki": -3.25002458691597
+    }
+  },
+  "abstention_rule": "standard answer, lower-cased, contains 'insufficient evidence'",
+  "primary": {
+    "id": "H1",
+    "gate": "Calibrated OR abstention",
+    "baseline": "Always-decompose + initial",
+    "metric": "pooled EM",
+    "margin_points": 2.0,
+    "rule": "90% CI lower bound of EM difference > -2 AND 95% CI upper bound of retrieval-call difference < 0 (paired, dataset-stratified bootstrap, 20,000 resamples)"
+  },
+  "secondary": [
+    {
+      "id": "H2",
+      "gate": "Calibrated, 7B-refit tau",
+      "claim": "non-inferior at 2 points with fewer calls"
+    },
+    {
+      "id": "H3",
+      "gate": "Abstention",
+      "claim": "non-inferior at 2 points with fewer calls"
+    },
+    {
+      "id": "H4",
+      "gate": "Calibrated, 1.5B tau",
+      "claim": "NOT non-inferior at 2 points"
+    }
+  ],
+  "secondary_correction": "Holm over H2-H4 one-sided non-inferiority p-values"
+}
