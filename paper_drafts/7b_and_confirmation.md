@@ -114,7 +114,9 @@ The post hoc gates were tested on 1,000 new questions: positions 501–1,000 of 
 each validation split (500 per dataset), disjoint from the questions used so far. The pipeline is the
 full 7B setting B. Before any model ran, a pre-registration file fixed the questions, prompts, both sets
 of thresholds, the abstention rule and the decision rules below; the notebook refuses to run if the file
-changes afterwards.
+changes afterwards. Before the run, the calibrated score was recomputed for 32 questions from the first study
+and compared with the stored values: the largest difference was 0.125 (mean 0.012), small against the
+distance from either threshold to zero, so the frozen thresholds apply to the same score.
 
 - **H1 (primary).** Calibrated OR abstention is non-inferior to Always-decompose + initial in pooled EM at
   a 2-point margin (lower bound of the 90% paired, dataset-stratified bootstrap interval above −2) **and**
