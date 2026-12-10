@@ -1,0 +1,37 @@
+Scope,Comparison,Metric,Diff,95% CI low,95% CI high,90% CI low,90% CI high,Min equivalence margin,Min non-inferiority margin,Equivalent at ±1,Non-inferior at 1,Equivalent at ±2,Non-inferior at 2,Equivalent at ±3,Non-inferior at 3
+hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,EM,0.6,-1.2,2.4,-0.809999999999991,2.0,2.0,0.809999999999991,False,True,False,True,True,True
+hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,F1,0.0010525550960647,-1.8535019956863703,1.8368368111948672,-1.5460189067184933,1.5381796944473347,1.5460189067184933,1.5460189067184933,False,False,True,True,True,True
+hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Containment,-0.8,-2.8000000000000003,1.2,-2.4,0.8,2.4,2.4,False,False,False,False,True,True
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,EM,-0.4,-1.6,0.8,-1.4000000000000001,0.6,1.4000000000000001,1.4000000000000001,False,False,True,True,True,True
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,F1,-0.5664659394812535,-1.961123316471804,0.8030171346704088,-1.7035274370048727,0.5707531775347394,1.7035274370048727,1.7035274370048727,False,False,True,True,True,True
+hotpotqa,Qwen-adaptive vs Always-decompose + initial,Containment,-0.6,-2.1999999999999997,0.8,-1.7999999999999998,0.6,1.7999999999999998,1.7999999999999998,False,False,True,True,True,True
+hotpotqa,Qwen-score-adaptive vs Oracle-adaptive,EM,0.0,-1.4000000000000001,1.4000000000000001,-1.2,1.2,1.2,1.2,False,False,True,True,True,True
+hotpotqa,Qwen-score-adaptive vs Oracle-adaptive,F1,-0.47272285062607633,-1.8330742040217847,0.8674793732253401,-1.6092640692640694,0.659604489596424,1.6092640692640694,1.6092640692640694,False,False,True,True,True,True
+hotpotqa,Qwen-score-adaptive vs Oracle-adaptive,Containment,-1.2,-2.8000000000000003,0.2,-2.4,0.0,2.4,2.4,False,False,False,False,True,True
+hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,EM,1.0,-0.2,2.4,0.0,2.1999999999999997,2.1999999999999997,-0.0,False,True,False,True,True,True
+hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,F1,0.567518494577318,-0.6531176470588236,1.8358462256697545,-0.4640111326581914,1.6327454571572217,1.6327454571572217,0.4640111326581914,False,True,True,True,True,True
+hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Containment,-0.2,-1.6,1.0,-1.4000000000000001,0.8,1.4000000000000001,1.4000000000000001,False,False,True,True,True,True
+2wiki,Qwen-score-adaptive vs Always-decompose + initial,EM,1.4000000000000001,-0.6,3.5999999999999996,-0.4,3.2,3.2,0.4,False,True,False,True,False,True
+2wiki,Qwen-score-adaptive vs Always-decompose + initial,F1,1.4292749203221589,-0.4603509953858925,3.3251497218401265,-0.16683341612705932,3.012143486473836,3.012143486473836,0.16683341612705932,False,True,False,True,False,True
+2wiki,Qwen-score-adaptive vs Always-decompose + initial,Containment,1.4000000000000001,-0.8,3.5999999999999996,-0.4,3.2,3.2,0.4,False,True,False,True,False,True
+2wiki,Qwen-adaptive vs Always-decompose + initial,EM,0.6,-1.0,2.1999999999999997,-0.6,1.7999999999999998,1.7999999999999998,0.6,False,True,True,True,True,True
+2wiki,Qwen-adaptive vs Always-decompose + initial,F1,0.695648331568635,-0.630692559074912,2.073640467656595,-0.4191347893444668,1.8504609580805025,1.8504609580805025,0.4191347893444668,False,True,True,True,True,True
+2wiki,Qwen-adaptive vs Always-decompose + initial,Containment,0.2,-1.4000000000000001,1.7999999999999998,-1.0,1.4000000000000001,1.4000000000000001,1.0,False,False,True,True,True,True
+2wiki,Qwen-score-adaptive vs Oracle-adaptive,EM,0.4,-1.6,2.4,-1.2,2.0,2.0,1.2,False,False,False,True,True,True
+2wiki,Qwen-score-adaptive vs Oracle-adaptive,F1,-0.043920616706994334,-1.8449785935254976,1.7216051637560925,-1.5440132126559374,1.454970340426686,1.5440132126559374,1.5440132126559374,False,False,True,True,True,True
+2wiki,Qwen-score-adaptive vs Oracle-adaptive,Containment,-0.2,-2.1999999999999997,1.7999999999999998,-1.7999999999999998,1.4000000000000001,1.7999999999999998,1.7999999999999998,False,False,True,True,True,True
+2wiki,Qwen-score-adaptive vs Qwen-adaptive,EM,0.8,-0.6,2.4,-0.4,2.0,2.0,0.4,False,True,False,True,True,True
+2wiki,Qwen-score-adaptive vs Qwen-adaptive,F1,0.7336265887535239,-0.594552941846595,2.097127410326171,-0.36502714182961854,1.8704774545543894,1.8704774545543894,0.36502714182961854,False,True,True,True,True,True
+2wiki,Qwen-score-adaptive vs Qwen-adaptive,Containment,1.2,-0.4,2.8000000000000003,-0.2,2.6,2.6,0.2,False,True,False,True,True,True
+pooled,Qwen-score-adaptive vs Always-decompose + initial,EM,1.0,-0.4,2.4,-0.1,2.1999999999999997,2.1999999999999997,0.1,False,True,False,True,True,True
+pooled,Qwen-score-adaptive vs Always-decompose + initial,F1,0.7151637377091119,-0.6154317386281295,2.0502367135502557,-0.3905463886191867,1.8366636559619778,1.8366636559619778,0.3905463886191867,False,True,True,True,True,True
+pooled,Qwen-score-adaptive vs Always-decompose + initial,Containment,0.3,-1.2,1.7999999999999998,-0.8999999999999999,1.6,1.6,0.8999999999999999,False,True,True,True,True,True
+pooled,Qwen-adaptive vs Always-decompose + initial,EM,0.1,-0.8999999999999999,1.0999999999999999,-0.7000000000000001,0.8999999999999999,0.8999999999999999,0.7000000000000001,True,True,True,True,True,True
+pooled,Qwen-adaptive vs Always-decompose + initial,F1,0.06459119604369078,-0.8929594944849877,1.0436491459477157,-0.7411495824772519,0.8722269783524632,0.8722269783524632,0.7411495824772519,True,True,True,True,True,True
+pooled,Qwen-adaptive vs Always-decompose + initial,Containment,-0.2,-1.3,0.8999999999999999,-1.0999999999999999,0.7000000000000001,1.0999999999999999,1.0999999999999999,False,False,True,True,True,True
+pooled,Qwen-score-adaptive vs Oracle-adaptive,EM,0.2,-1.0,1.4000000000000001,-0.8,1.2,1.2,0.8,False,True,True,True,True,True
+pooled,Qwen-score-adaptive vs Oracle-adaptive,F1,-0.2583217336665353,-1.380431357221515,0.8552757912472967,-1.1927826527376437,0.6838589558202486,1.1927826527376437,1.1927826527376437,False,False,True,True,True,True
+pooled,Qwen-score-adaptive vs Oracle-adaptive,Containment,-0.7000000000000001,-1.9,0.5,-1.7000000000000002,0.3,1.7000000000000002,1.7000000000000002,False,False,True,True,True,True
+pooled,Qwen-score-adaptive vs Qwen-adaptive,EM,0.8999999999999999,-0.1,1.9,0.1,1.7000000000000002,1.7000000000000002,0.0,False,True,True,True,True,True
+pooled,Qwen-score-adaptive vs Qwen-adaptive,F1,0.650572541665421,-0.25804445040253865,1.573115605541688,-0.10270446515129174,1.4180785384464176,1.4180785384464176,0.10270446515129174,False,True,True,True,True,True
+pooled,Qwen-score-adaptive vs Qwen-adaptive,Containment,0.5,-0.5,1.5,-0.3,1.4000000000000001,1.4000000000000001,0.3,False,True,True,True,True,True
