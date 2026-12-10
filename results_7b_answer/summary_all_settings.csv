@@ -1,0 +1,64 @@
+setting,scope,system,EM,F1,Containment,Evidence recall,Complete evidence,Retrieval calls,Model calls,Decomposed
+1.5B (scaled study),pooled,Standard RAG,0.254,0.3502939696744572,0.349,0.7,0.432,1.0,1.0,0.0
+1.5B (scaled study),pooled,Always-decompose,0.268,0.3720224968384002,0.374,0.7835,0.574,2.67,3.67,1.0
+1.5B (scaled study),pooled,Always-decompose + initial,0.27,0.3779221660862949,0.383,0.815,0.624,3.67,3.67,1.0
+1.5B (scaled study),pooled,Similarity-adaptive,0.257,0.3540505932568245,0.355,0.7135,0.457,1.396,1.396,0.141
+1.5B (scaled study),pooled,Qwen-adaptive,0.271,0.37856807804673176,0.381,0.804,0.602,2.993,3.993,0.749
+1.5B (scaled study),pooled,Qwen-score-adaptive,0.28,0.38507380346338604,0.386,0.77975,0.566,2.346,3.346,0.506
+1.5B (scaled study),pooled,Oracle-adaptive,0.278,0.3876570208000513,0.393,0.815,0.624,2.505,2.505,0.568
+A: 7B reader,pooled,Standard RAG,0.324,0.3873116817766497,0.371,0.7,0.432,1.0,1.0,0.0
+A: 7B reader,pooled,Always-decompose,0.349,0.419859565889306,0.403,0.7835,0.574,2.67,3.67,1.0
+A: 7B reader,pooled,Always-decompose + initial,0.391,0.46892282442200645,0.447,0.815,0.624,3.67,3.67,1.0
+A: 7B reader,pooled,Similarity-adaptive,0.336,0.40177212834762266,0.385,0.7135,0.457,1.396,1.396,0.141
+A: 7B reader,pooled,Qwen-adaptive,0.393,0.468139243234942,0.447,0.804,0.602,2.993,3.993,0.749
+A: 7B reader,pooled,Qwen-score-adaptive,0.383,0.45639386078412475,0.438,0.77975,0.566,2.346,3.346,0.506
+A: 7B reader,pooled,Oracle-adaptive,0.405,0.48099328716903494,0.464,0.815,0.624,2.505,2.505,0.568
+B: full 7B,pooled,Standard RAG,0.324,0.3873116817766497,0.371,0.7,0.432,1.0,1.0,0.0
+B: full 7B,pooled,Always-decompose,0.351,0.42845596874417746,0.412,0.7915,0.596,1.902,2.902,1.0
+B: full 7B,pooled,Always-decompose + initial,0.399,0.47534252848663366,0.459,0.8265,0.656,2.902,2.902,1.0
+B: full 7B,pooled,Similarity-adaptive,0.336,0.40187216051359903,0.385,0.714,0.458,1.273,1.273,0.141
+B: full 7B,pooled,Qwen-adaptive,0.397,0.4721348710833878,0.456,0.811,0.624,2.389,3.389,0.749
+B: full 7B,pooled,Qwen-score-adaptive,0.378,0.45087810259036604,0.436,0.77575,0.565,1.842,2.842,0.506
+B: full 7B,pooled,Oracle-adaptive,0.407,0.48316733481586827,0.465,0.8265,0.656,2.115,2.115,0.568
+1.5B (scaled study),hotpotqa,Standard RAG,0.278,0.39600294079054116,0.384,0.72,0.484,1.0,1.0,0.0
+1.5B (scaled study),hotpotqa,Always-decompose,0.314,0.4325486695560181,0.428,0.805,0.642,2.748,3.748,1.0
+1.5B (scaled study),hotpotqa,Always-decompose + initial,0.32,0.44922587534549574,0.446,0.841,0.696,3.748,3.748,1.0
+1.5B (scaled study),hotpotqa,Similarity-adaptive,0.284,0.4035161879552758,0.396,0.747,0.534,1.792,1.792,0.282
+1.5B (scaled study),hotpotqa,Qwen-adaptive,0.316,0.4435612159506832,0.44,0.831,0.678,2.896,3.896,0.692
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive,0.326,0.4492364008964564,0.438,0.812,0.646,2.322,3.322,0.482
+1.5B (scaled study),hotpotqa,Oracle-adaptive,0.326,0.4539636294027172,0.45,0.841,0.696,2.396,2.396,0.516
+A: 7B reader,hotpotqa,Standard RAG,0.344,0.4322441626775469,0.406,0.72,0.484,1.0,1.0,0.0
+A: 7B reader,hotpotqa,Always-decompose,0.402,0.4956084479100653,0.466,0.805,0.642,2.748,3.748,1.0
+A: 7B reader,hotpotqa,Always-decompose + initial,0.424,0.5278859085842726,0.492,0.841,0.696,3.748,3.748,1.0
+A: 7B reader,hotpotqa,Similarity-adaptive,0.368,0.4611650558194927,0.434,0.747,0.534,1.792,1.792,0.282
+A: 7B reader,hotpotqa,Qwen-adaptive,0.43,0.5302520795434771,0.496,0.831,0.678,2.896,3.896,0.692
+A: 7B reader,hotpotqa,Qwen-score-adaptive,0.42,0.5197766104571383,0.494,0.812,0.646,2.322,3.322,0.482
+A: 7B reader,hotpotqa,Oracle-adaptive,0.436,0.5400030245545203,0.512,0.841,0.696,2.396,2.396,0.516
+B: full 7B,hotpotqa,Standard RAG,0.344,0.4322441626775469,0.406,0.72,0.484,1.0,1.0,0.0
+B: full 7B,hotpotqa,Always-decompose,0.416,0.5250102419616594,0.5,0.814,0.662,1.904,2.904,1.0
+B: full 7B,hotpotqa,Always-decompose + initial,0.43,0.5365083044859885,0.51,0.849,0.716,2.904,2.904,1.0
+B: full 7B,hotpotqa,Similarity-adaptive,0.368,0.46136512015144554,0.434,0.748,0.536,1.546,1.546,0.282
+B: full 7B,hotpotqa,Qwen-adaptive,0.424,0.529400348986856,0.506,0.835,0.69,2.292,3.292,0.692
+B: full 7B,hotpotqa,Qwen-score-adaptive,0.41,0.5144192795332801,0.494,0.811,0.648,1.872,2.872,0.482
+B: full 7B,hotpotqa,Oracle-adaptive,0.438,0.5460626790492197,0.518,0.849,0.716,1.924,1.924,0.516
+1.5B (scaled study),2wiki,Standard RAG,0.23,0.3045849985583732,0.314,0.68,0.38,1.0,1.0,0.0
+1.5B (scaled study),2wiki,Always-decompose,0.222,0.3114963241207823,0.32,0.762,0.506,2.592,3.592,1.0
+1.5B (scaled study),2wiki,Always-decompose + initial,0.22,0.30661845682709404,0.32,0.789,0.552,3.592,3.592,1.0
+1.5B (scaled study),2wiki,Similarity-adaptive,0.23,0.3045849985583732,0.314,0.68,0.38,1.0,1.0,0.0
+1.5B (scaled study),2wiki,Qwen-adaptive,0.226,0.3135749401427804,0.322,0.777,0.526,3.09,4.09,0.806
+1.5B (scaled study),2wiki,Qwen-score-adaptive,0.234,0.32091120603031564,0.334,0.7475,0.486,2.37,3.37,0.53
+1.5B (scaled study),2wiki,Oracle-adaptive,0.23,0.3213504121973856,0.336,0.789,0.552,2.614,2.614,0.62
+A: 7B reader,2wiki,Standard RAG,0.304,0.34237920087575263,0.336,0.68,0.38,1.0,1.0,0.0
+A: 7B reader,2wiki,Always-decompose,0.296,0.34411068386854665,0.34,0.762,0.506,2.592,3.592,1.0
+A: 7B reader,2wiki,Always-decompose + initial,0.358,0.40995974025974025,0.402,0.789,0.552,3.592,3.592,1.0
+A: 7B reader,2wiki,Similarity-adaptive,0.304,0.34237920087575263,0.336,0.68,0.38,1.0,1.0,0.0
+A: 7B reader,2wiki,Qwen-adaptive,0.356,0.40602640692640696,0.398,0.777,0.526,3.09,4.09,0.806
+A: 7B reader,2wiki,Qwen-score-adaptive,0.346,0.39301111111111114,0.382,0.7475,0.486,2.37,3.37,0.53
+A: 7B reader,2wiki,Oracle-adaptive,0.374,0.4219835497835498,0.416,0.789,0.552,2.614,2.614,0.62
+B: full 7B,2wiki,Standard RAG,0.304,0.34237920087575263,0.336,0.68,0.38,1.0,1.0,0.0
+B: full 7B,2wiki,Always-decompose,0.286,0.3319016955266956,0.324,0.769,0.53,1.9,2.9,1.0
+B: full 7B,2wiki,Always-decompose + initial,0.368,0.41417675248727875,0.408,0.804,0.596,2.9,2.9,1.0
+B: full 7B,2wiki,Similarity-adaptive,0.304,0.34237920087575263,0.336,0.68,0.38,1.0,1.0,0.0
+B: full 7B,2wiki,Qwen-adaptive,0.37,0.4148693931799195,0.406,0.787,0.558,2.486,3.486,0.806
+B: full 7B,2wiki,Qwen-score-adaptive,0.346,0.3873369256474519,0.378,0.7405,0.482,1.812,2.812,0.53
+B: full 7B,2wiki,Oracle-adaptive,0.376,0.42027199058251685,0.412,0.804,0.596,2.306,2.306,0.62

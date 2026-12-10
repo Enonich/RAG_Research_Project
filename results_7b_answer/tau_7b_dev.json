@@ -1,0 +1,16 @@
+{
+  "hotpotqa": {
+    "tau": -2.250004455447197,
+    "dev_EM": 0.426,
+    "dev_always_EM": 0.43,
+    "dev_decompose_rate": 0.632,
+    "rule": "lowest tau with dev EM >= always-decompose + initial EM - 0.5 points (setting B)"
+  },
+  "2wiki": {
+    "tau": -3.25002458691597,
+    "dev_EM": 0.364,
+    "dev_always_EM": 0.368,
+    "dev_decompose_rate": 0.72,
+    "rule": "lowest tau with dev EM >= always-decompose + initial EM - 0.5 points (setting B)"
+  }
+}

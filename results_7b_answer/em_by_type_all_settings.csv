@@ -1,0 +1,19 @@
+setting,dataset,type,Standard RAG,Always-decompose + initial,Qwen-score-adaptive
+1.5B (scaled study),hotpotqa,bridge,0.263,0.314,0.317
+1.5B (scaled study),hotpotqa,comparison,0.33,0.339,0.357
+1.5B (scaled study),2wiki,comparison,0.256,0.24,0.273
+1.5B (scaled study),2wiki,compositional,0.113,0.109,0.118
+1.5B (scaled study),2wiki,bridge_comparison,0.515,0.505,0.515
+1.5B (scaled study),2wiki,inference,0.123,0.105,0.105
+A: 7B reader,hotpotqa,bridge,0.307,0.405,0.399
+A: 7B reader,hotpotqa,comparison,0.473,0.491,0.491
+A: 7B reader,2wiki,comparison,0.661,0.661,0.686
+A: 7B reader,2wiki,compositional,0.149,0.176,0.186
+A: 7B reader,2wiki,bridge_comparison,0.287,0.485,0.376
+A: 7B reader,2wiki,inference,0.175,0.193,0.193
+B: full 7B,hotpotqa,bridge,0.307,0.389,0.381
+B: full 7B,hotpotqa,comparison,0.473,0.571,0.509
+B: full 7B,2wiki,comparison,0.661,0.736,0.711
+B: full 7B,2wiki,compositional,0.149,0.149,0.163
+B: full 7B,2wiki,bridge_comparison,0.287,0.515,0.406
+B: full 7B,2wiki,inference,0.175,0.175,0.175
