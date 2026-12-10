@@ -1,0 +1,13 @@
+Setting,Gate,EM,Retrieval calls,Decomposed,EM vs always+initial,CI low,CI high,90% low,Non-inferior at 2
+1.5B (scaled study),Calibrated (frozen tau),0.28,2.346,0.506,1.0,-0.4,2.4,-0.2,True
+1.5B (scaled study),Abstention,0.26,1.238,0.088,-1.0,-2.8000000000000003,0.8,-2.5,False
+1.5B (scaled study),Calibrated OR abstention,0.281,2.367,0.513,1.0999999999999999,-0.2,2.5,0.0,True
+1.5B (scaled study),Always-decompose + initial,0.27,3.67,1.0,0.0,0.0,0.0,0.0,True
+A: 7B reader,Calibrated (frozen tau),0.383,2.346,0.506,-0.8,-2.4,0.7000000000000001,-2.1,False
+A: 7B reader,Abstention,0.39,1.976,0.368,-0.1,-1.7000000000000002,1.5,-1.5,True
+A: 7B reader,Calibrated OR abstention,0.405,2.582,0.592,1.4000000000000001,0.1,2.7,0.3,True
+A: 7B reader,Always-decompose + initial,0.391,3.67,1.0,0.0,0.0,0.0,0.0,True
+B: full 7B,Calibrated (frozen tau),0.378,1.842,0.506,-2.1,-3.6999999999999997,-0.5,-3.5000000000000004,False
+B: full 7B,Abstention,0.396,1.676,0.368,-0.3,-1.9,1.3,-1.6,True
+B: full 7B,Calibrated OR abstention,0.406,2.072,0.592,0.7000000000000001,-0.6,1.9,-0.4,True
+B: full 7B,Always-decompose + initial,0.399,2.902,1.0,0.0,0.0,0.0,0.0,True

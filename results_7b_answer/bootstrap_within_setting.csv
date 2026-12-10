@@ -1,0 +1,289 @@
+Setting,Scope,Comparison,Metric,Diff,CI low,CI high,90% low,90% high,CI excludes 0,Non-inferior at 2,Equivalent at ±2
+1.5B (scaled study),hotpotqa,Always-decompose + initial vs Standard RAG,EM,4.2,1.4000000000000001,7.000000000000001,1.7999999999999998,6.6000000000000005,True,True,False
+1.5B (scaled study),hotpotqa,Always-decompose + initial vs Standard RAG,F1,5.322293455495461,2.5603255532231883,8.162666692549909,2.9715510107769303,7.695706244673057,True,True,False
+1.5B (scaled study),hotpotqa,Always-decompose + initial vs Standard RAG,Containment,6.2,3.4000000000000004,9.2,3.8,8.799999999999999,True,True,False
+1.5B (scaled study),hotpotqa,Always-decompose + initial vs Standard RAG,Retrieval calls,2.748,2.664,2.836,2.678,2.82,True,,
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Standard RAG,EM,3.8,1.4000000000000001,6.4,1.7999999999999998,6.0,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Standard RAG,F1,4.755827516014207,2.311497550022915,7.292511530916077,2.697096715219242,6.876814556226851,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Standard RAG,Containment,5.6000000000000005,3.2,8.200000000000001,3.5999999999999996,7.8,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Standard RAG,Retrieval calls,1.896,1.766,2.03,1.786,2.006,True,,
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Standard RAG,EM,4.8,2.8000000000000003,7.000000000000001,3.0,6.6000000000000005,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Standard RAG,F1,5.323346010591527,3.251683902422553,7.518035436659456,3.567292189364567,7.151769031119386,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Standard RAG,Containment,5.4,3.2,7.6,3.5999999999999996,7.199999999999999,True,True,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.322,1.19195,1.456,1.21,1.434,True,,
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Standard RAG,EM,4.8,2.6,7.199999999999999,2.8000000000000003,6.800000000000001,True,True,False
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Standard RAG,F1,5.796068861217603,3.5104582784365386,8.14938660881452,3.8825379935345614,7.779854100006274,True,True,False
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Standard RAG,Containment,6.6000000000000005,4.2,9.2,4.6,8.6,True,True,False
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Standard RAG,Retrieval calls,1.396,1.266,1.53,1.286,1.508,True,,
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Always-decompose + initial,EM,-0.4,-1.6,0.8,-1.4000000000000001,0.6,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Always-decompose + initial,F1,-0.5664659394812533,-1.9511787462145076,0.7657420188731348,-1.7240840523329848,0.5633847608862986,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Always-decompose + initial,Containment,-0.6,-2.1999999999999997,0.8,-1.7999999999999998,0.6,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.852,-0.976,-0.732,-0.956,-0.75,True,,
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,EM,0.6,-1.2,2.4,-0.8,2.0,False,True,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,F1,0.0010525550960647665,-1.8242129113019974,1.8399248806011181,-1.539974011991528,1.5389458901950304,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Containment,-0.8,-2.8000000000000003,1.2,-2.4,0.8,False,False,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.426,-1.564,-1.29,-1.542,-1.312,True,,
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,EM,1.0,-0.2,2.4,0.0,2.1999999999999997,False,True,False
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,F1,0.5675184945773181,-0.6451932773109245,1.8077925375278314,-0.4629685412626589,1.612379946850534,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Containment,-0.2,-1.6,1.2,-1.2,0.8,False,True,True
+1.5B (scaled study),hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.574,-0.682,-0.47,-0.666,-0.486,True,,
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,EM,0.0,-1.4000000000000001,1.4000000000000001,-1.2,1.2,False,True,True
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,F1,0.47272285062607633,-0.8512391483964066,1.843175359586649,-0.6473388376856118,1.6123159242191494,False,True,True
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Containment,1.2,-0.2,2.8000000000000003,0.0,2.4,False,True,False
+1.5B (scaled study),hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.074,-0.062,0.21,-0.038,0.188,False,,
+1.5B (scaled study),2wiki,Always-decompose + initial vs Standard RAG,EM,-1.0,-3.5999999999999996,1.4000000000000001,-3.2,1.0,False,False,False
+1.5B (scaled study),2wiki,Always-decompose + initial vs Standard RAG,F1,0.20334582687209063,-2.2795457062613553,2.6721911364237316,-1.8823700814239648,2.2597311583872073,False,True,False
+1.5B (scaled study),2wiki,Always-decompose + initial vs Standard RAG,Containment,0.6,-2.1999999999999997,3.4000000000000004,-1.7999999999999998,3.0,False,True,False
+1.5B (scaled study),2wiki,Always-decompose + initial vs Standard RAG,Retrieval calls,2.592,2.52,2.666,2.532,2.654,True,,
+1.5B (scaled study),2wiki,Qwen-adaptive vs Standard RAG,EM,-0.4,-2.4,1.6,-2.0,1.2,False,False,False
+1.5B (scaled study),2wiki,Qwen-adaptive vs Standard RAG,F1,0.8989941584407259,-1.1531701514491657,2.9705840114492656,-0.8296465525952504,2.6301928278755002,False,True,False
+1.5B (scaled study),2wiki,Qwen-adaptive vs Standard RAG,Containment,0.8,-1.6,3.2,-1.2,2.8000000000000003,False,True,False
+1.5B (scaled study),2wiki,Qwen-adaptive vs Standard RAG,Retrieval calls,2.09,1.98,2.2,1.998,2.182,True,,
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Standard RAG,EM,0.4,-1.0,1.7999999999999998,-0.8,1.6,False,True,True
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Standard RAG,F1,1.6326207471942498,0.10822009372009365,3.231586119381944,0.3443303981924671,2.9590385742672494,True,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Standard RAG,Containment,2.0,0.2,3.8,0.4,3.5999999999999996,True,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.37,1.2459500000000001,1.496,1.264,1.478,True,,
+1.5B (scaled study),2wiki,Oracle-adaptive vs Standard RAG,EM,0.0,-2.0,2.0,-1.6,1.6,False,True,True
+1.5B (scaled study),2wiki,Oracle-adaptive vs Standard RAG,F1,1.6765413639012443,-0.3494129496910215,3.7273393195307163,-0.049564938474471895,3.3675340274987335,False,True,False
+1.5B (scaled study),2wiki,Oracle-adaptive vs Standard RAG,Containment,2.1999999999999997,0.0,4.3999999999999995,0.4,4.0,False,True,False
+1.5B (scaled study),2wiki,Oracle-adaptive vs Standard RAG,Retrieval calls,1.614,1.49,1.738,1.508,1.718,True,,
+1.5B (scaled study),2wiki,Qwen-adaptive vs Always-decompose + initial,EM,0.6,-0.8,2.1999999999999997,-0.6,1.7999999999999998,False,True,True
+1.5B (scaled study),2wiki,Qwen-adaptive vs Always-decompose + initial,F1,0.6956483315686351,-0.6633454916016585,2.086474210307226,-0.4381709756965923,1.85000852692883,False,True,True
+1.5B (scaled study),2wiki,Qwen-adaptive vs Always-decompose + initial,Containment,0.2,-1.4000000000000001,1.7999999999999998,-1.0,1.4000000000000001,False,True,True
+1.5B (scaled study),2wiki,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.502,-0.6,-0.408,-0.584,-0.422,True,,
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Always-decompose + initial,EM,1.4000000000000001,-0.6,3.4000000000000004,-0.4,3.2,False,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Always-decompose + initial,F1,1.4292749203221589,-0.44014686834003725,3.33256807282484,-0.15226242170227006,3.0339619465084255,False,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Always-decompose + initial,Containment,1.4000000000000001,-0.8,3.5999999999999996,-0.4,3.2,False,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.222,-1.348,-1.1,-1.328,-1.12,True,,
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Qwen-adaptive,EM,0.8,-0.6,2.1999999999999997,-0.4,2.0,False,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Qwen-adaptive,F1,0.7336265887535238,-0.5641209662972045,2.0774067850106532,-0.3628715353446001,1.8604797796630612,False,True,True
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Qwen-adaptive,Containment,1.2,-0.4,2.8000000000000003,0.0,2.6,False,True,False
+1.5B (scaled study),2wiki,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.72,-0.828,-0.614,-0.812,-0.63,True,,
+1.5B (scaled study),2wiki,Oracle-adaptive vs Qwen-score-adaptive,EM,-0.4,-2.4,1.4000000000000001,-2.0,1.2,False,False,False
+1.5B (scaled study),2wiki,Oracle-adaptive vs Qwen-score-adaptive,F1,0.04392061670699432,-1.7421410654532947,1.8186195091114563,-1.4423124648657157,1.5252265262085694,False,True,True
+1.5B (scaled study),2wiki,Oracle-adaptive vs Qwen-score-adaptive,Containment,0.2,-1.7999999999999998,2.1999999999999997,-1.4000000000000001,1.7999999999999998,False,True,True
+1.5B (scaled study),2wiki,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.244,0.104,0.382,0.126,0.362,True,,
+1.5B (scaled study),pooled,Always-decompose + initial vs Standard RAG,EM,1.6,-0.3,3.5000000000000004,0.0,3.1,False,True,False
+1.5B (scaled study),pooled,Always-decompose + initial vs Standard RAG,F1,2.7628196411837758,0.8955668092938422,4.630357898661387,1.1854801539962216,4.338291681803506,True,True,False
+1.5B (scaled study),pooled,Always-decompose + initial vs Standard RAG,Containment,3.4000000000000004,1.4000000000000001,5.5,1.7000000000000002,5.1,True,True,False
+1.5B (scaled study),pooled,Always-decompose + initial vs Standard RAG,Retrieval calls,2.67,2.615,2.727,2.623,2.717,True,,
+1.5B (scaled study),pooled,Qwen-adaptive vs Standard RAG,EM,1.7000000000000002,0.1,3.3000000000000003,0.4,3.0,True,True,False
+1.5B (scaled study),pooled,Qwen-adaptive vs Standard RAG,F1,2.827410837227467,1.2296604933727142,4.454053092695648,1.4802761327508005,4.188354823079451,True,True,False
+1.5B (scaled study),pooled,Qwen-adaptive vs Standard RAG,Containment,3.2,1.5,5.0,1.7999999999999998,4.7,True,True,False
+1.5B (scaled study),pooled,Qwen-adaptive vs Standard RAG,Retrieval calls,1.993,1.907,2.079,1.921,2.065,True,,
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Standard RAG,EM,2.6,1.4000000000000001,3.9,1.6,3.6999999999999997,True,True,False
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Standard RAG,F1,3.4779833788928882,2.1773354635730158,4.819588157470136,2.3838829527493757,4.597282960286342,True,True,False
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Standard RAG,Containment,3.6999999999999997,2.3,5.2,2.5,4.9,True,True,False
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.346,1.255,1.44,1.269,1.424,True,,
+1.5B (scaled study),pooled,Oracle-adaptive vs Standard RAG,EM,2.4,0.8999999999999999,3.9,1.0999999999999999,3.6999999999999997,True,True,False
+1.5B (scaled study),pooled,Oracle-adaptive vs Standard RAG,F1,3.7363051125594238,2.206816160777509,5.290053187858736,2.4571000214647998,5.031033497844224,True,True,False
+1.5B (scaled study),pooled,Oracle-adaptive vs Standard RAG,Containment,4.3999999999999995,2.8000000000000003,6.1,3.0,5.800000000000001,True,True,False
+1.5B (scaled study),pooled,Oracle-adaptive vs Standard RAG,Retrieval calls,1.505,1.413,1.596,1.429,1.58,True,,
+1.5B (scaled study),pooled,Qwen-adaptive vs Always-decompose + initial,EM,0.1,-0.8999999999999999,1.0999999999999999,-0.7000000000000001,0.8999999999999999,False,True,True
+1.5B (scaled study),pooled,Qwen-adaptive vs Always-decompose + initial,F1,0.06459119604369094,-0.9081646977884654,1.0343253802428438,-0.7505370853891368,0.8850669423187317,False,True,True
+1.5B (scaled study),pooled,Qwen-adaptive vs Always-decompose + initial,Containment,-0.2,-1.3,0.8999999999999999,-1.0999999999999999,0.7000000000000001,False,True,True
+1.5B (scaled study),pooled,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.677,-0.757,-0.599,-0.743,-0.612,True,,
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Always-decompose + initial,EM,1.0,-0.4,2.4,-0.2,2.1999999999999997,False,True,False
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Always-decompose + initial,F1,0.7151637377091119,-0.594865045509687,2.045393277891564,-0.39399454632031045,1.8376583414337824,False,True,True
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Always-decompose + initial,Containment,0.3,-1.2,1.7999999999999998,-0.8999999999999999,1.5,False,True,True
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.324,-1.415,-1.232,-1.401,-1.247,True,,
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Qwen-adaptive,EM,0.8999999999999999,-0.1,1.9,0.1,1.7000000000000002,False,True,True
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Qwen-adaptive,F1,0.650572541665421,-0.251252705387148,1.5572205640721501,-0.1074257830404889,1.4160716676941911,False,True,True
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Qwen-adaptive,Containment,0.5,-0.5,1.5,-0.3,1.4000000000000001,False,True,True
+1.5B (scaled study),pooled,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.647,-0.723,-0.572,-0.711,-0.583,True,,
+1.5B (scaled study),pooled,Oracle-adaptive vs Qwen-score-adaptive,EM,-0.2,-1.4000000000000001,1.0,-1.2,0.8,False,True,True
+1.5B (scaled study),pooled,Oracle-adaptive vs Qwen-score-adaptive,F1,0.2583217336665354,-0.8398624853433126,1.3838158989572846,-0.6669649004839607,1.1983551646576285,False,True,True
+1.5B (scaled study),pooled,Oracle-adaptive vs Qwen-score-adaptive,Containment,0.7000000000000001,-0.5,1.9,-0.3,1.7000000000000002,False,True,True
+1.5B (scaled study),pooled,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.159,0.061,0.255,0.076,0.239,True,,
+A: 7B reader,hotpotqa,Always-decompose + initial vs Standard RAG,EM,8.0,4.8,11.200000000000001,5.4,10.8,True,True,False
+A: 7B reader,hotpotqa,Always-decompose + initial vs Standard RAG,F1,9.56417459067258,6.4428987677390746,12.744253688112448,6.92196653924386,12.217422425661283,True,True,False
+A: 7B reader,hotpotqa,Always-decompose + initial vs Standard RAG,Containment,8.6,5.2,12.0,5.800000000000001,11.4,True,True,False
+A: 7B reader,hotpotqa,Always-decompose + initial vs Standard RAG,Retrieval calls,2.748,2.664,2.836,2.678,2.82,True,,
+A: 7B reader,hotpotqa,Qwen-adaptive vs Standard RAG,EM,8.6,5.800000000000001,11.4,6.2,11.0,True,True,False
+A: 7B reader,hotpotqa,Qwen-adaptive vs Standard RAG,F1,9.800791686593016,7.069088208699117,12.59043266632862,7.507138206862396,12.141268552425108,True,True,False
+A: 7B reader,hotpotqa,Qwen-adaptive vs Standard RAG,Containment,9.0,6.0,12.0,6.6000000000000005,11.600000000000001,True,True,False
+A: 7B reader,hotpotqa,Qwen-adaptive vs Standard RAG,Retrieval calls,1.896,1.766,2.03,1.786,2.006,True,,
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Standard RAG,EM,7.6,5.2,10.2,5.6000000000000005,9.8,True,True,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Standard RAG,F1,8.753244777959148,6.273773336808891,11.33964985940078,6.659664537727106,10.928913129900272,True,True,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Standard RAG,Containment,8.799999999999999,6.0,11.600000000000001,6.4,11.200000000000001,True,True,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.322,1.19195,1.456,1.21,1.434,True,,
+A: 7B reader,hotpotqa,Oracle-adaptive vs Standard RAG,EM,9.2,6.6000000000000005,12.0,7.000000000000001,11.4,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Standard RAG,F1,10.775886187697333,8.167930677080056,13.53385287257578,8.576821396762574,13.078134179945325,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Standard RAG,Containment,10.6,7.8,13.600000000000001,8.200000000000001,13.0,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Standard RAG,Retrieval calls,1.396,1.266,1.53,1.286,1.508,True,,
+A: 7B reader,hotpotqa,Qwen-adaptive vs Always-decompose + initial,EM,0.6,-0.8,2.1999999999999997,-0.6,1.7999999999999998,False,True,True
+A: 7B reader,hotpotqa,Qwen-adaptive vs Always-decompose + initial,F1,0.2366170959204344,-1.1603277863747457,1.6647593215437806,-0.941297000440529,1.4284751398072166,False,True,True
+A: 7B reader,hotpotqa,Qwen-adaptive vs Always-decompose + initial,Containment,0.4,-1.0,1.7999999999999998,-0.8,1.6,False,True,True
+A: 7B reader,hotpotqa,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.852,-0.976,-0.732,-0.956,-0.75,True,,
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,EM,-0.4,-2.4,1.6,-2.0,1.2,False,False,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,F1,-0.8109298127134309,-2.698917911374433,1.0817020898275056,-2.3917598717717508,0.7759747009010436,False,False,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Containment,0.2,-1.6,2.0,-1.4000000000000001,1.7999999999999998,False,True,True
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.426,-1.564,-1.29,-1.542,-1.312,True,,
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,EM,-1.0,-2.4,0.2,-2.1999999999999997,0.0,False,False,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,F1,-1.0475469086338653,-2.341984318169101,0.1723532076032069,-2.122431038996257,-0.01891054578011117,False,False,False
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Containment,-0.2,-1.4000000000000001,1.0,-1.2,0.8,False,True,True
+A: 7B reader,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.574,-0.682,-0.47,-0.666,-0.486,True,,
+A: 7B reader,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,EM,1.6,0.2,3.2,0.4,2.8000000000000003,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,F1,2.022641409738184,0.6317693059628545,3.5385433608094883,0.8567567567567569,3.2801846846846847,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Containment,1.7999999999999998,0.4,3.4000000000000004,0.6,3.2,True,True,False
+A: 7B reader,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.074,-0.062,0.21,-0.038,0.188,False,,
+A: 7B reader,2wiki,Always-decompose + initial vs Standard RAG,EM,5.4,2.1999999999999997,8.6,2.8000000000000003,8.0,True,True,False
+A: 7B reader,2wiki,Always-decompose + initial vs Standard RAG,F1,6.758053938398765,3.5438279718365933,9.988547768323624,4.077278947106533,9.466001642036122,True,True,False
+A: 7B reader,2wiki,Always-decompose + initial vs Standard RAG,Containment,6.6000000000000005,3.4000000000000004,9.8,3.8,9.4,True,True,False
+A: 7B reader,2wiki,Always-decompose + initial vs Standard RAG,Retrieval calls,2.592,2.52,2.666,2.532,2.654,True,,
+A: 7B reader,2wiki,Qwen-adaptive vs Standard RAG,EM,5.2,2.4,8.0,2.8000000000000003,7.6,True,True,False
+A: 7B reader,2wiki,Qwen-adaptive vs Standard RAG,F1,6.364720605065433,3.5124741254913667,9.254028275364478,3.9772544160820025,8.781286435786436,True,True,False
+A: 7B reader,2wiki,Qwen-adaptive vs Standard RAG,Containment,6.2,3.2,9.2,3.8,8.6,True,True,False
+A: 7B reader,2wiki,Qwen-adaptive vs Standard RAG,Retrieval calls,2.09,1.98,2.2,1.998,2.182,True,,
+A: 7B reader,2wiki,Qwen-score-adaptive vs Standard RAG,EM,4.2,2.1999999999999997,6.4,2.4,6.0,True,True,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Standard RAG,F1,5.063191023535852,2.961734674329502,7.269457033388063,3.3002785987958396,6.8909532019704445,True,True,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Standard RAG,Containment,4.6,2.6,6.800000000000001,2.8000000000000003,6.4,True,True,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.37,1.2459500000000001,1.496,1.264,1.478,True,,
+A: 7B reader,2wiki,Oracle-adaptive vs Standard RAG,EM,7.000000000000001,4.3999999999999995,9.8,4.8,9.2,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Standard RAG,F1,7.960434890779719,5.29145243071105,10.730348260934466,5.720957356819426,10.257166144200626,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Standard RAG,Containment,8.0,5.2,10.8,5.6000000000000005,10.4,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Standard RAG,Retrieval calls,1.614,1.49,1.738,1.508,1.718,True,,
+A: 7B reader,2wiki,Qwen-adaptive vs Always-decompose + initial,EM,-0.2,-1.6,1.2,-1.4000000000000001,1.0,False,True,True
+A: 7B reader,2wiki,Qwen-adaptive vs Always-decompose + initial,F1,-0.3933333333333333,-1.8533333333333333,1.0666666666666669,-1.5933333333333335,0.8066666666666666,False,True,True
+A: 7B reader,2wiki,Qwen-adaptive vs Always-decompose + initial,Containment,-0.4,-1.7999999999999998,1.0,-1.6,0.8,False,True,True
+A: 7B reader,2wiki,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.502,-0.6,-0.408,-0.584,-0.422,True,,
+A: 7B reader,2wiki,Qwen-score-adaptive vs Always-decompose + initial,EM,-1.2,-3.5999999999999996,1.2,-3.2,0.8,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Always-decompose + initial,F1,-1.6948629148629146,-4.117465367965368,0.7178549783549767,-3.7305728715728708,0.3401226551226549,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Always-decompose + initial,Containment,-2.0,-4.3999999999999995,0.4,-4.0,0.0,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.222,-1.348,-1.1,-1.328,-1.12,True,,
+A: 7B reader,2wiki,Qwen-score-adaptive vs Qwen-adaptive,EM,-1.0,-3.0,1.0,-2.6,0.6,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Qwen-adaptive,F1,-1.3015295815295815,-3.2672380952380955,0.6507936507936508,-2.933275613275613,0.33968253968253964,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Qwen-adaptive,Containment,-1.6,-3.5999999999999996,0.4,-3.2,0.0,False,False,False
+A: 7B reader,2wiki,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.72,-0.828,-0.614,-0.812,-0.63,True,,
+A: 7B reader,2wiki,Oracle-adaptive vs Qwen-score-adaptive,EM,2.8000000000000003,1.0,4.6,1.2,4.3999999999999995,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Qwen-score-adaptive,F1,2.897243867243867,1.0703023088023087,4.839279942279941,1.351212121212121,4.494290764790765,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Qwen-score-adaptive,Containment,3.4000000000000004,1.6,5.4,1.7999999999999998,5.0,True,True,False
+A: 7B reader,2wiki,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.244,0.104,0.382,0.126,0.362,True,,
+A: 7B reader,pooled,Always-decompose + initial vs Standard RAG,EM,6.7,4.5,9.0,4.8,8.6,True,True,False
+A: 7B reader,pooled,Always-decompose + initial vs Standard RAG,F1,8.161114264535673,5.917428544086987,10.421367525653288,6.276044246927325,10.04700385189388,True,True,False
+A: 7B reader,pooled,Always-decompose + initial vs Standard RAG,Containment,7.6,5.3,10.0,5.7,9.6,True,True,False
+A: 7B reader,pooled,Always-decompose + initial vs Standard RAG,Retrieval calls,2.67,2.615,2.727,2.623,2.717,True,,
+A: 7B reader,pooled,Qwen-adaptive vs Standard RAG,EM,6.9,4.9,8.9,5.2,8.6,True,True,False
+A: 7B reader,pooled,Qwen-adaptive vs Standard RAG,F1,8.082756145829224,6.092978023038457,10.095819968205426,6.410604291997378,9.76359523098267,True,True,False
+A: 7B reader,pooled,Qwen-adaptive vs Standard RAG,Containment,7.6,5.5,9.700000000000001,5.8999999999999995,9.4,True,True,False
+A: 7B reader,pooled,Qwen-adaptive vs Standard RAG,Retrieval calls,1.993,1.907,2.079,1.921,2.065,True,,
+A: 7B reader,pooled,Qwen-score-adaptive vs Standard RAG,EM,5.8999999999999995,4.3,7.6,4.6,7.3,True,True,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Standard RAG,F1,6.908217900747498,5.287553826983159,8.593441849790233,5.533300889075082,8.313161357571412,True,True,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Standard RAG,Containment,6.7,5.0,8.5,5.2,8.200000000000001,True,True,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Standard RAG,Retrieval calls,1.346,1.255,1.44,1.269,1.424,True,,
+A: 7B reader,pooled,Oracle-adaptive vs Standard RAG,EM,8.1,6.2,10.0,6.5,9.700000000000001,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Standard RAG,F1,9.368160539238525,7.502079461049614,11.279847928834583,7.79182628054687,10.978228807636516,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Standard RAG,Containment,9.3,7.3,11.3,7.6,11.0,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Standard RAG,Retrieval calls,1.505,1.413,1.596,1.429,1.58,True,,
+A: 7B reader,pooled,Qwen-adaptive vs Always-decompose + initial,EM,0.2,-0.8,1.3,-0.7000000000000001,1.0999999999999999,False,True,True
+A: 7B reader,pooled,Qwen-adaptive vs Always-decompose + initial,F1,-0.07835811870644944,-1.0904798444353376,0.9337473288851998,-0.9188382082674532,0.7751101477243808,False,True,True
+A: 7B reader,pooled,Qwen-adaptive vs Always-decompose + initial,Containment,0.0,-1.0,1.0,-0.8999999999999999,0.8999999999999999,False,True,True
+A: 7B reader,pooled,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.677,-0.757,-0.599,-0.743,-0.612,True,,
+A: 7B reader,pooled,Qwen-score-adaptive vs Always-decompose + initial,EM,-0.8,-2.3,0.8,-2.1,0.5,False,False,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Always-decompose + initial,F1,-1.252896363788173,-2.7857717325927305,0.290314916606249,-2.5402186552180193,0.05082474964600895,False,False,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Always-decompose + initial,Containment,-0.8999999999999999,-2.4,0.7000000000000001,-2.1999999999999997,0.4,False,False,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.324,-1.415,-1.232,-1.401,-1.247,True,,
+A: 7B reader,pooled,Qwen-score-adaptive vs Qwen-adaptive,EM,-1.0,-2.1999999999999997,0.1,-2.0,0.0,False,False,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Qwen-adaptive,F1,-1.1745382450817232,-2.320708300545257,-0.054485534230099976,-2.134478512103512,-0.23331676958307399,True,False,False
+A: 7B reader,pooled,Qwen-score-adaptive vs Qwen-adaptive,Containment,-0.8999999999999999,-2.1,0.2,-1.9,0.0,False,True,True
+A: 7B reader,pooled,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.647,-0.723,-0.572,-0.711,-0.583,True,,
+A: 7B reader,pooled,Oracle-adaptive vs Qwen-score-adaptive,EM,2.1999999999999997,1.0999999999999999,3.4000000000000004,1.2,3.2,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Qwen-score-adaptive,F1,2.4599426384910257,1.3063693188894803,3.660489486344324,1.4869914561608109,3.4613976896880123,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Qwen-score-adaptive,Containment,2.6,1.4000000000000001,3.8024999999997817,1.6,3.5999999999999996,True,True,False
+A: 7B reader,pooled,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.159,0.061,0.255,0.076,0.239,True,,
+B: full 7B,hotpotqa,Always-decompose + initial vs Standard RAG,EM,8.6,5.6000000000000005,11.799999999999999,6.0,11.200000000000001,True,True,False
+B: full 7B,hotpotqa,Always-decompose + initial vs Standard RAG,F1,10.426414180844167,7.300479809808283,13.571739408032785,7.790659434807809,13.0800367009987,True,True,False
+B: full 7B,hotpotqa,Always-decompose + initial vs Standard RAG,Containment,10.4,7.000000000000001,13.8,7.6,13.200000000000001,True,True,False
+B: full 7B,hotpotqa,Always-decompose + initial vs Standard RAG,Retrieval calls,1.904,1.826,1.984,1.84,1.97,True,,
+B: full 7B,hotpotqa,Qwen-adaptive vs Standard RAG,EM,8.0,5.2,10.8,5.6000000000000005,10.4,True,True,False
+B: full 7B,hotpotqa,Qwen-adaptive vs Standard RAG,F1,9.715618630930905,6.917700863298218,12.599851947052176,7.342233959394058,12.123567020154262,True,True,False
+B: full 7B,hotpotqa,Qwen-adaptive vs Standard RAG,Containment,10.0,7.000000000000001,13.0,7.3999999999999995,12.6,True,True,False
+B: full 7B,hotpotqa,Qwen-adaptive vs Standard RAG,Retrieval calls,1.292,1.196,1.39,1.21,1.376,True,,
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Standard RAG,EM,6.6000000000000005,4.2,9.0,4.6,8.6,True,True,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Standard RAG,F1,8.21751168557332,5.76497772802829,10.749585424698916,6.1356261473860565,10.315139987607647,True,True,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Standard RAG,Containment,8.799999999999999,6.2,11.600000000000001,6.6000000000000005,11.0,True,True,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Standard RAG,Retrieval calls,0.872,0.78,0.968,0.794,0.952,True,,
+B: full 7B,hotpotqa,Oracle-adaptive vs Standard RAG,EM,9.4,6.800000000000001,12.2,7.199999999999999,11.799999999999999,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Standard RAG,F1,11.381851637167276,8.63927941401417,14.253011174369309,9.053080027660371,13.749453315894492,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Standard RAG,Containment,11.200000000000001,8.200000000000001,14.2,8.799999999999999,13.8,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Standard RAG,Retrieval calls,0.924,0.83,1.02,0.844,1.004,True,,
+B: full 7B,hotpotqa,Qwen-adaptive vs Always-decompose + initial,EM,-0.6,-2.0,0.8,-1.7999999999999998,0.6,False,True,True
+B: full 7B,hotpotqa,Qwen-adaptive vs Always-decompose + initial,F1,-0.7107955499132641,-2.0963375215980733,0.6199953708900567,-1.858283049540853,0.40058115232271246,False,True,True
+B: full 7B,hotpotqa,Qwen-adaptive vs Always-decompose + initial,Containment,-0.4,-1.7999999999999998,1.0,-1.6,0.8,False,True,True
+B: full 7B,hotpotqa,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.612,-0.706,-0.52,-0.692,-0.534,True,,
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,EM,-2.0,-4.0,0.0,-3.5999999999999996,-0.4,False,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,F1,-2.208902495270849,-4.230200071090743,-0.3187138587269737,-3.867261604144603,-0.6071929506418644,True,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Containment,-1.6,-3.5999999999999996,0.4,-3.4000000000000004,0.0,False,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.032,-1.138,-0.926,-1.12,-0.944,True,,
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,EM,-1.4000000000000001,-2.8000000000000003,0.0,-2.6,-0.2,False,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,F1,-1.4981069453575848,-2.975530467217168,-0.13441078152683028,-2.7250801035442977,-0.35081010108184024,True,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Containment,-1.2,-2.6,0.2,-2.4,0.0,False,False,False
+B: full 7B,hotpotqa,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.42,-0.502,-0.342,-0.49,-0.352,True,,
+B: full 7B,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,EM,2.8000000000000003,1.2,4.6,1.4000000000000001,4.2,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,F1,3.1643399515939565,1.5223720531947076,4.971951208593082,1.768408714329767,4.650248610821837,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Containment,2.4,0.8,4.2,1.0,3.8,True,True,False
+B: full 7B,hotpotqa,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.052,-0.048,0.152,-0.032,0.136,False,,
+B: full 7B,2wiki,Always-decompose + initial vs Standard RAG,EM,6.4,3.2,9.6,3.5999999999999996,9.2,True,True,False
+B: full 7B,2wiki,Always-decompose + initial vs Standard RAG,F1,7.17975516115262,3.9805888054776437,10.454740966837155,4.48531746031746,9.91971485662956,True,True,False
+B: full 7B,2wiki,Always-decompose + initial vs Standard RAG,Containment,7.199999999999999,4.0,10.4,4.6,10.0,True,True,False
+B: full 7B,2wiki,Always-decompose + initial vs Standard RAG,Retrieval calls,1.9,1.79,2.01,1.806,1.992,True,,
+B: full 7B,2wiki,Qwen-adaptive vs Standard RAG,EM,6.6000000000000005,3.8,9.6,4.2,9.0,True,True,False
+B: full 7B,2wiki,Qwen-adaptive vs Standard RAG,F1,7.24901923041669,4.460530587833219,10.160096518726283,4.872838208373598,9.690808303412657,True,True,False
+B: full 7B,2wiki,Qwen-adaptive vs Standard RAG,Containment,7.000000000000001,4.2,9.8,4.6,9.4,True,True,False
+B: full 7B,2wiki,Qwen-adaptive vs Standard RAG,Retrieval calls,1.486,1.366,1.606,1.386,1.586,True,,
+B: full 7B,2wiki,Qwen-score-adaptive vs Standard RAG,EM,4.2,2.1999999999999997,6.2,2.6,6.0,True,True,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Standard RAG,F1,4.495772477169936,2.538088756373693,6.615573020194164,2.846524356869185,6.234170843776107,True,True,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Standard RAG,Containment,4.2,2.1999999999999997,6.2,2.6,6.0,True,True,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Standard RAG,Retrieval calls,0.812,0.716,0.9100499999999957,0.732,0.894,True,,
+B: full 7B,2wiki,Oracle-adaptive vs Standard RAG,EM,7.199999999999999,4.3999999999999995,10.0,4.8,9.6,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Standard RAG,F1,7.789278970676429,4.989468626503563,10.691844216733053,5.44435273790537,10.21038978061664,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Standard RAG,Containment,7.6,4.8,10.6,5.2,10.0,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Standard RAG,Retrieval calls,1.306,1.172,1.442,1.192,1.42,True,,
+B: full 7B,2wiki,Qwen-adaptive vs Always-decompose + initial,EM,0.2,-1.4000000000000001,1.7999999999999998,-1.0,1.4000000000000001,False,True,True
+B: full 7B,2wiki,Qwen-adaptive vs Always-decompose + initial,F1,0.06926406926406928,-1.4285714285714286,1.5714285714285712,-1.1852813852813853,1.3238095238095238,False,True,True
+B: full 7B,2wiki,Qwen-adaptive vs Always-decompose + initial,Containment,-0.2,-1.7999999999999998,1.4000000000000001,-1.4000000000000001,1.0,False,True,True
+B: full 7B,2wiki,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.414,-0.502,-0.332,-0.486,-0.344,True,,
+B: full 7B,2wiki,Qwen-score-adaptive vs Always-decompose + initial,EM,-2.1999999999999997,-4.8,0.4,-4.3999999999999995,0.0,False,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Always-decompose + initial,F1,-2.6839826839826837,-5.247640692640693,-0.16274891774891967,-4.845021645021644,-0.5618614718614724,True,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Always-decompose + initial,Containment,-3.0,-5.6000000000000005,-0.4,-5.2,-0.8,True,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.088,-1.218,-0.962,-1.196,-0.982,True,,
+B: full 7B,2wiki,Qwen-score-adaptive vs Qwen-adaptive,EM,-2.4,-4.6,-0.4,-4.2,-0.6,True,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Qwen-adaptive,F1,-2.753246753246753,-4.841709956709956,-0.7437229437229438,-4.514285714285713,-1.0476190476190477,True,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Qwen-adaptive,Containment,-2.8000000000000003,-5.0,-0.8,-4.6,-1.0,True,False,False
+B: full 7B,2wiki,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.674,-0.792,-0.558,-0.772,-0.578,True,,
+B: full 7B,2wiki,Oracle-adaptive vs Qwen-score-adaptive,EM,3.0,1.0,5.2,1.2,4.8,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Qwen-score-adaptive,F1,3.293506493506493,1.2388961038961037,5.457142857142857,1.561818181818182,5.109090909090909,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Qwen-score-adaptive,Containment,3.4000000000000004,1.2,5.6000000000000005,1.6,5.2,True,True,False
+B: full 7B,2wiki,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.494,0.36,0.634,0.382,0.61,True,,
+B: full 7B,pooled,Always-decompose + initial vs Standard RAG,EM,7.5,5.2,9.8,5.6000000000000005,9.4,True,True,False
+B: full 7B,pooled,Always-decompose + initial vs Standard RAG,F1,8.803084670998393,6.545860825715856,11.097249295203419,6.915079192706253,10.710435822459026,True,True,False
+B: full 7B,pooled,Always-decompose + initial vs Standard RAG,Containment,8.799999999999999,6.5,11.200000000000001,6.800000000000001,10.8,True,True,False
+B: full 7B,pooled,Always-decompose + initial vs Standard RAG,Retrieval calls,1.902,1.835,1.971,1.845,1.959,True,,
+B: full 7B,pooled,Qwen-adaptive vs Standard RAG,EM,7.3,5.3,9.4,5.6000000000000005,9.0,True,True,False
+B: full 7B,pooled,Qwen-adaptive vs Standard RAG,F1,8.482318930673797,6.445753661026024,10.537425462446498,6.788539414347023,10.205393904499296,True,True,False
+B: full 7B,pooled,Qwen-adaptive vs Standard RAG,Containment,8.5,6.4,10.7,6.7,10.299999999999999,True,True,False
+B: full 7B,pooled,Qwen-adaptive vs Standard RAG,Retrieval calls,1.389,1.313,1.467,1.325,1.455,True,,
+B: full 7B,pooled,Qwen-score-adaptive vs Standard RAG,EM,5.4,3.8,7.000000000000001,4.1000000000000005,6.7,True,True,False
+B: full 7B,pooled,Qwen-score-adaptive vs Standard RAG,F1,6.356642081371628,4.760159379189311,8.00858707822464,5.008902273770531,7.742474262350671,True,True,False
+B: full 7B,pooled,Qwen-score-adaptive vs Standard RAG,Containment,6.5,4.8,8.200000000000001,5.1,7.9,True,True,False
+B: full 7B,pooled,Qwen-score-adaptive vs Standard RAG,Retrieval calls,0.842,0.775,0.911,0.786,0.9,True,,
+B: full 7B,pooled,Oracle-adaptive vs Standard RAG,EM,8.3,6.4,10.299999999999999,6.7,10.0,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Standard RAG,F1,9.585565303921852,7.6201476902171095,11.623353579593417,7.932095319495354,11.287366783113688,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Standard RAG,Containment,9.4,7.3999999999999995,11.5,7.7,11.200000000000001,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Standard RAG,Retrieval calls,1.115,1.034975,1.198,1.046,1.184,True,,
+B: full 7B,pooled,Qwen-adaptive vs Always-decompose + initial,EM,-0.2,-1.2,0.8,-1.0999999999999999,0.7000000000000001,False,True,True
+B: full 7B,pooled,Qwen-adaptive vs Always-decompose + initial,F1,-0.3207657403245974,-1.3190718370056942,0.6790098023694208,-1.1623606100447568,0.5200621584320416,False,True,True
+B: full 7B,pooled,Qwen-adaptive vs Always-decompose + initial,Containment,-0.3,-1.3,0.7000000000000001,-1.2,0.6,False,True,True
+B: full 7B,pooled,Qwen-adaptive vs Always-decompose + initial,Retrieval calls,-0.513,-0.576,-0.45,-0.566,-0.46,True,,
+B: full 7B,pooled,Qwen-score-adaptive vs Always-decompose + initial,EM,-2.1,-3.6999999999999997,-0.5,-3.5000000000000004,-0.7000000000000001,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Always-decompose + initial,F1,-2.4464425896267668,-4.074460232911481,-0.8563396608312558,-3.812456346289786,-1.1147810511730019,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Always-decompose + initial,Containment,-2.3,-3.9,-0.7000000000000001,-3.6999999999999997,-0.8999999999999999,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Always-decompose + initial,Retrieval calls,-1.06,-1.143,-0.977,-1.13,-0.99,True,,
+B: full 7B,pooled,Qwen-score-adaptive vs Qwen-adaptive,EM,-1.9,-3.2,-0.7000000000000001,-3.0,-0.8950000000000726,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Qwen-adaptive,F1,-2.125676849302169,-3.3934165947011214,-0.9033548386232213,-3.1924491495290725,-1.079756444472557,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Qwen-adaptive,Containment,-2.0,-3.3000000000000003,-0.7000000000000001,-3.1,-0.8999999999999999,True,False,False
+B: full 7B,pooled,Qwen-score-adaptive vs Qwen-adaptive,Retrieval calls,-0.547,-0.618,-0.477,-0.607,-0.488,True,,
+B: full 7B,pooled,Oracle-adaptive vs Qwen-score-adaptive,EM,2.9000000000000004,1.6,4.3,1.7999999999999998,4.1000000000000005,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Qwen-score-adaptive,F1,3.2289232225502245,1.893908716950479,4.614702338148276,2.1100977518008412,4.381803936075674,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Qwen-score-adaptive,Containment,2.9000000000000004,1.5,4.3,1.7000000000000002,4.1000000000000005,True,True,False
+B: full 7B,pooled,Oracle-adaptive vs Qwen-score-adaptive,Retrieval calls,0.273,0.189,0.358,0.202,0.344,True,,
