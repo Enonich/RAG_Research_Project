@@ -135,6 +135,16 @@ pip install -q --force-reinstall "transformers>=4.45.0,<4.46.0" \
 
 Restart the runtime after the forced reinstall.
 
+**Analysis scripts (CPU only, from the repository root):** these read the committed results folders and need `pandas`, `numpy`, `matplotlib`, `transformers`, `sentence-transformers` and `datasets`. The cost scripts download the Qwen2.5 tokenizers, the MiniLM embedder and the two validation sets from the Hugging Face Hub on first run.
+
+```bash
+python analysis/cost_equiv.py            # scaled study: rag_scaled_results/compute_cost.csv, equivalence_tests.csv
+python analysis/gate_7b_posthoc.py       # 7B study: results_7b_answer/posthoc_*.csv, tau_7b_dev.json
+python analysis/cost_confirmation.py     # confirmation: results_gate_confirmation/compute_cost.csv
+python analysis/plot_confirmation.py results_gate_confirmation/summary.csv \
+    results_gate_confirmation/figure3_accuracy_vs_cost.png
+```
+
 ---
 
 ## Evaluation details
@@ -165,3 +175,7 @@ Sections 1–8 of the notebook contain the earlier evaluation on 100 HotpotQA qu
 - **HotpotQA:** Yang et al., EMNLP 2018. **2WikiMultiHopQA:** Ho et al., COLING 2020.
 - **Qwen2.5:** Qwen Team, Alibaba Cloud.
 - **Sentence-Transformers** and **FAISS** for retrieval.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
