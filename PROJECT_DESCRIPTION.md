@@ -1,6 +1,6 @@
 # Project Description
 
-## Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated Sufficiency Gating for Adaptive Query Decomposition in RAG Systems
+## Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated and Abstention-Based Gating for Adaptive Query Decomposition
 
 ### Overview
 

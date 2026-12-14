@@ -1,6 +1,6 @@
 # Evidence-Adaptive Retrieval for Multi-Hop Question Answering
 
-Code and results for the paper **"Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated Sufficiency Gating for Adaptive Query Decomposition in RAG Systems."**
+Code and results for the paper **"Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated and Abstention-Based Gating for Adaptive Query Decomposition."**
 
 Decomposing a multi-hop question into sub-questions improves retrieval, but doing it for every question multiplies retrieval and generation calls. This project tests whether an **evidence-sufficiency gate**, placed after a single initial retrieval, can trigger decomposition only when the retrieved evidence is incomplete.
 
