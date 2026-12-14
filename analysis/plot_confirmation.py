@@ -20,7 +20,7 @@ lab = {
     "Generated verdict": ((4, 12), "left", "bottom"),
     "Calibrated, 1.5B tau": ((10, 0), "left", "center"),
     "Calibrated, 7B-refit tau": ((10, -2), "left", "center"),
-    "Abstention": ((-10, 0), "right", "center"),
+    "Abstention": ((-14, 0), "right", "center"),
     "Calibrated OR abstention": ((0, 14), "center", "bottom"),
     "Oracle (reference)": ((10, 0), "left", "center"),
 }
@@ -28,7 +28,7 @@ names = {"Calibrated, 1.5B tau": "Calibrated, 1.5B τ", "Calibrated, 7B-refit ta
 for sysname, (off, ha, va) in lab.items():
     r = s.loc[sysname]
     x, y = r["Retrieval calls"], r["EM"]
-    primary = sysname == "Calibrated OR abstention"
+    primary = sysname in ("Calibrated OR abstention", "Abstention")
     if sysname.startswith("Oracle"):
         ax.scatter(x, y, s=140, facecolor="white", edgecolor=grey, linewidth=2, zorder=3)
     else:
@@ -36,7 +36,7 @@ for sysname, (off, ha, va) in lab.items():
     ax.annotate(names.get(sysname, sysname), (x, y), xytext=off, textcoords="offset points", ha=ha, va=va,
                 fontsize=13, color=ink if primary else muted, fontweight="bold" if primary else "normal")
 
-a, p = s.loc["Always-decompose + initial"], s.loc["Calibrated OR abstention"]
+a, p = s.loc["Always-decompose + initial"], s.loc["Abstention"]
 saved = a["Retrieval calls"] - p["Retrieval calls"]
 y0 = 0.3045
 ax.annotate("", xy=(p["Retrieval calls"], y0), xytext=(a["Retrieval calls"], y0),
@@ -56,7 +56,7 @@ for side in ["top", "right", "left"]:
 ax.spines["bottom"].set_color("#BBBBBB")
 ax.set_xlabel("Mean retrieval calls per question", fontsize=13.5, color=muted, labelpad=10)
 ax.text(0, 1.02, "Exact Match", transform=ax.transAxes, fontsize=13.5, color=muted, ha="right" if False else "left")
-fig.text(0.03, 0.955, "On new questions, the combined gate is as accurate as always decomposing with 28% fewer calls",
+fig.text(0.03, 0.955, "On new questions, both abstention-based gates match always decomposing with fewer calls",
          fontsize=16, fontweight="bold", color=ink)
 fig.text(0.03, 0.91, "Pooled Exact Match against mean retrieval calls per question, 1,000 new questions, full 7B pipeline",
          fontsize=13, color=muted)

@@ -40,7 +40,25 @@ Key findings (paired stratified bootstrap, 20,000 resamples, 95% CIs):
 4. **Robustness:** the result holds under a lenient answer-containment metric, when the threshold is transferred between datasets, and in all 300 threshold resamples (EM always within 1 point of always decomposing, with savings of 16–52%).
 5. **Error analysis:** decomposition turns retrieval errors into reading errors. 379 of the calibrated gate's 720 errors occur with every gold paragraph in context, so the 1.5B answer model is now the bottleneck.
 
-Both LLM gates make one 7B judge call per question, which the other systems do not; the paper discusses this cost.
+Both LLM gates make one 7B judge call per question, which the other systems do not. Counted in floating-point operations, that call costs more than the decompositions it avoids: the calibrated gate needs about 20 TFLOPs per question against 5.6 for always decomposing (`rag_scaled_results/compute_cost.csv`). Its saving is in retrieval and answer-model calls, not in compute.
+
+---
+
+## Follow-up: a 7B answer model and a pre-registered confirmation
+
+**7B answer model (`RAG_7B_Answer_Study.ipynb`, `results_7b_answer/`).** Replacing the 1.5B answer model with Qwen2.5-7B-Instruct on the same 1,000 questions raises EM on questions with complete evidence from 0.336 to 0.563, and decomposition now helps on both datasets (+8.6 EM points on HotpotQA, +6.4 on 2Wiki). The threshold fitted for the 1.5B pipeline no longer matches always decomposing (−2.1 points [−3.7, −0.5]). The 7B model answers "Insufficient evidence" far more often (27% of HotpotQA and 47% of 2Wiki questions), which suggested using that abstention as a gate (`analysis/gate_7b_posthoc.py`).
+
+**Pre-registered confirmation (`RAG_Gate_Confirmation.ipynb`, `results_gate_confirmation/`).** The post hoc gates were tested on 1,000 new questions (positions 501–1,000 of the same shuffles) with the full 7B pipeline, under a pre-registration written before any model ran. Non-inferiority margin: 2 EM points, pooled.
+
+| System | Pooled EM | Retrieval calls | Compute vs always decomposing | Pre-registered outcome |
+|---|---|---|---|---|
+| Always-decompose + initial | 0.368 | 2.95 | 1.00× (21.1 TFLOPs) | baseline |
+| **Abstention** (decompose when the answer abstains) | 0.364 | **1.76** | **0.70×** | H3 supported |
+| Calibrated OR abstention | 0.363 | 2.12 | 1.53× | H1 (primary) supported |
+| Calibrated, 7B-refit τ | 0.355 | 2.29 | 1.57× | H2 not supported |
+| Calibrated, 1.5B τ | 0.339 | 1.89 | 1.42× | H4 supported (not non-inferior, as predicted) |
+
+The abstention gate is the practical result: as accurate as always decomposing, with 40% fewer retrieval calls, 30% less compute and no judge. The combined gate saves calls but not compute. On HotpotQA alone, no gate is non-inferior; the pooled test is the one that was pre-registered. Compute is computed by `analysis/cost_confirmation.py`.
 
 ---
 
@@ -75,6 +93,12 @@ All systems are composed exactly from shared, cached components (one initial ret
 | `Evidence_Adaptive_Retrieval_Paper.docx` | **The paper.** |
 | `RAG_Research_Project_V2.ipynb` | **The notebook for the paper.** Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
 | `rag_scaled_results/` | Everything the scaled study produced: the cached model outputs (`cache_*.jsonl`), the per-question components and question ids, the fitted thresholds, the summary and per-question tables, the paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`), the error analysis (`error_analysis_*.csv`) and the figures. |
+| `RAG_7B_Answer_Study.ipynb` | The 7B answer-model study: setting A (7B reader on the 1.5B evidence) and setting B (full 7B pipeline), with the thresholds frozen. Results in `results_7b_answer/`. |
+| `RAG_Gate_Confirmation.ipynb` | The pre-registered confirmation on 1,000 new questions, saved with the outputs of the run. Results, the pre-registration and Figure 3 in `results_gate_confirmation/`. |
+| `analysis/cost_equiv.py` | Token counts, FLOPs per system and equivalence / non-inferiority tests for the scaled study (CPU only). |
+| `analysis/gate_7b_posthoc.py` | The post hoc abstention gates and the 7B-refit threshold, from the 7B study. |
+| `analysis/cost_confirmation.py` | FLOPs and estimated time per system for the confirmation run (CPU only). |
+| `analysis/plot_confirmation.py` | Draws Figure 3 from `results_gate_confirmation/summary.csv`. |
 | `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |
 | `RAG_Research_Paper1_2.docx` | The earlier write-up of the preliminary study (100 HotpotQA questions). |
 
@@ -117,16 +141,18 @@ Restart the runtime after the forced reinstall.
 - **Exact Match / token F1:** SQuAD-style normalisation (lowercase, strip punctuation and articles, collapse whitespace), maximum over gold aliases.
 - **Answer containment:** a lenient check that the normalised gold answer appears in the prediction, used as a robustness check.
 - **Evidence recall:** paragraph level against the gold supporting paragraphs. *Complete evidence* means every gold paragraph is in the final context.
-- **Cost:** retrieval calls per question (1 for accept, 1 + k for decompose, k for Always-decompose), plus one 7B judge call for the LLM gates.
+- **Cost:** retrieval calls per question (1 for accept, 1 + k for decompose, k for Always-decompose), plus one 7B judge call for the LLM gates. Compute is estimated as 2 × non-embedding parameters per token plus attention, from exact token counts of every prompt and output.
 - **Gate accuracy:** sensitivity, specificity and balanced accuracy against the incomplete-evidence label, with decompose as the positive class.
-- **Significance:** paired percentile bootstrap, 20,000 resamples, stratified by dataset for pooled results. Intervals are not adjusted for multiple comparisons.
+- **Significance:** paired percentile bootstrap, 20,000 resamples, stratified by dataset for pooled results. Intervals are not adjusted for multiple comparisons, except the secondary tests of the confirmation, which are Holm-adjusted.
 
 ## Limitations
 
-- **Small models:** a 1.5B answer model and a 4-bit 7B judge. Stronger models may change the size of the effects.
-- **Distractor setting:** each question is answered from about ten candidate paragraphs, not an open corpus.
+- **Small models:** a 1.5B answer model and a 4-bit 7B judge; the follow-up uses a 4-bit 7B answer model. Larger and unquantised models were not tested.
+- **Distractor setting:** each question is answered from about ten candidate paragraphs, not an open corpus, so retrieval calls are cheap.
+- **Cost of the judge:** gates that consult the 7B judge use more compute than always decomposing, in both pipelines. Only the abstention gate saves compute and time.
 - **Proxy label:** gates are fitted and scored against "the initial retrieval missed a gold paragraph", which is not the same as "the answer will be wrong".
-- **Design order:** the calibrated gate was introduced after the generated verdict was seen to over-decompose; its threshold was fitted on training questions only and checked by resampling and cross-dataset transfer.
+- **Design order:** the calibrated gate was introduced after the generated verdict was seen to over-decompose, and the abstention gates after the 7B study; the latter were then tested under a pre-registration, and two of three were confirmed.
+- **Abstention signal:** it needs an answer model that abstains when evidence is missing; with the 1.5B model the abstention gate was not non-inferior.
 - **MuSiQue** is not yet included.
 
 ## Preliminary study
