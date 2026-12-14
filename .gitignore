@@ -10,3 +10,6 @@ __pycache__/
 
 # Personal MCP tool settings
 .mcp.json
+
+# Word sources of the paper (the paper is published on arXiv)
+*.docx

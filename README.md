@@ -1,6 +1,6 @@
 # Evidence-Adaptive Retrieval for Multi-Hop Question Answering
 
-Code and results for the paper **"Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated and Abstention-Based Gating for Adaptive Query Decomposition."**
+Code and results for the paper **"Evidence-Adaptive Retrieval for Multi-Hop Question Answering: Calibrated and Abstention-Based Gating for Adaptive Query Decomposition."** The paper will be linked here once it is on arXiv.
 
 Decomposing a multi-hop question into sub-questions improves retrieval, but doing it for every question multiplies retrieval and generation calls. This project tests whether an **evidence-sufficiency gate**, placed after a single initial retrieval, can trigger decomposition only when the retrieved evidence is incomplete.
 
@@ -90,7 +90,6 @@ All systems are composed exactly from shared, cached components (one initial ret
 
 | Path | Description |
 |---|---|
-| `Evidence_Adaptive_Retrieval_Paper.docx` | **The paper.** |
 | `RAG_Research_Project_V2.ipynb` | **The notebook for the paper.** Sections 1–8 hold the preliminary 100-question study; Section 9 holds the scaled study reported in the paper; Section 10 summarises the conclusions; Section 11 exports the results. |
 | `rag_scaled_results/` | Everything the scaled study produced: the cached model outputs (`cache_*.jsonl`), the per-question components and question ids, the fitted thresholds, the summary and per-question tables, the paired bootstrap comparisons, gate accuracy, robustness checks (`robustness_*.csv`), the error analysis (`error_analysis_*.csv`) and the figures. |
 | `RAG_7B_Answer_Study.ipynb` | The 7B answer-model study: setting A (7B reader on the 1.5B evidence) and setting B (full 7B pipeline), with the thresholds frozen. Results in `results_7b_answer/`. |
@@ -101,7 +100,6 @@ All systems are composed exactly from shared, cached components (one initial ret
 | `analysis/cost_confirmation.py` | FLOPs and estimated time per system for the confirmation run (CPU only). |
 | `analysis/plot_confirmation.py` | Draws Figure 3 from `results_gate_confirmation/summary.csv`. |
 | `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |
-| `RAG_Research_Paper1_2.docx` | The earlier write-up of the preliminary study (100 HotpotQA questions). |
 
 Key parts of Section 9:
 
