@@ -97,6 +97,7 @@ All systems are composed exactly from shared, cached components (one initial ret
 | `RAG_Gate_Confirmation.ipynb` | The pre-registered confirmation on 1,000 new questions, saved with the outputs of the run. Results, the pre-registration and Figure 3 in `results_gate_confirmation/`. |
 | `analysis/cost_equiv.py` | Token counts, FLOPs per system and equivalence / non-inferiority tests for the scaled study (CPU only). |
 | `analysis/gate_7b_posthoc.py` | The post hoc abstention gates and the 7B-refit threshold, from the 7B study. |
+| `analysis/cost_common.py` | Shared by both cost scripts: the prompts (verbatim from the notebook), the tokenizers and the FLOPs accounting. |
 | `analysis/cost_confirmation.py` | FLOPs and estimated time per system for the confirmation run (CPU only). |
 | `analysis/plot_confirmation.py` | Draws Figure 3 from `results_gate_confirmation/summary.csv`. |
 | `RAG_Research_Project.ipynb`, `RAG_Oracle_Analysis.ipynb` | The original notebooks of the preliminary study, kept for reference. |

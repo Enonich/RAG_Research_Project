@@ -1,6 +1,6 @@
 """Compute cost of each system on the confirmation questions (full 7B pipeline).
 
-Reuses the prompts and FLOPs accounting of analysis/cost_equiv.py, applied to the stored texts in
+Uses the prompts and FLOPs accounting in analysis/cost_common.py (shared with cost_equiv.py), applied to the stored texts in
 results_gate_confirmation/{ds}_components.json. Every model call is the 7B model. Also estimates
 time per question from the run's measured per-item step times (batched, so a throughput proxy).
 
@@ -11,24 +11,17 @@ import json, os, sys
 
 import numpy as np
 import pandas as pd
+from datasets import load_dataset
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 CONF = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "results_gate_confirmation")
 
-# Load prompts, tokenizers, retriever and FLOPs helpers from cost_equiv.py without running its analysis.
-src = open(os.path.join(HERE, "cost_equiv.py"), encoding="utf8").read()
-src = src.split("# Per-question component costs")[0]
-sys.argv = [sys.argv[0], os.path.join(ROOT, "rag_scaled_results"), os.path.join(ROOT, "rag_scaled_results")]
-ns = {"__file__": os.path.join(HERE, "cost_equiv.py")}
-exec(compile(src, "cost_equiv_head", "exec"), ns)
-g = lambda k: ns[k]
-tok, emb_model, load_dataset = g("tok"), g("emb_model"), g("load_dataset")
-answer_messages, decompose_messages = g("answer_messages"), g("decompose_messages")
-rewrite_messages, judge_messages = g("rewrite_messages"), g("judge_messages")
-n_prompt, n_out, gen_flops, score_flops = g("n_prompt"), g("n_out"), g("gen_flops"), g("score_flops")
-JUDGE_PREFIX, SUFF, INSUFF, MINILM_N, SOURCES, K = (g("JUDGE_PREFIX"), g("SUFF"), g("INSUFF"), g("MINILM_N"),
-                                                   g("SOURCES"), g("K"))
+sys.path.insert(0, HERE)
+from cost_common import (  # noqa: E402
+    SOURCES, K, MINILM_N, JUDGE_PREFIX, SUFF, INSUFF, tok, emb_model,
+    answer_messages, decompose_messages, rewrite_messages, judge_messages, n_prompt, n_out, gen_flops, score_flops)
+
 PRE = json.load(open(os.path.join(CONF, "preregistration.json")))
 TAU15 = PRE["thresholds"]["tau_1.5B"]
 
