@@ -16,6 +16,8 @@ The project ran in two stages with the same question:
 
 1. **Preliminary study:** 100 HotpotQA questions, four systems and a gold-label oracle. An LLM judge matched the accuracy of always decomposing but saved no retrieval calls, and a similarity gate barely triggered.
 2. **Scaled study (reported in the paper):** 1,000 questions over two datasets, six systems plus an oracle, and a new **calibrated** gate. This stage answers the question: yes, with calibration.
+3. **7B answer model:** the same questions with Qwen2.5-7B-Instruct as the answer model. Decomposition helps on both datasets, but the threshold fitted for the 1.5B pipeline no longer works; the 7B model's own "Insufficient evidence" replies turn out to be a gate signal.
+4. **Pre-registered confirmation:** the abstention-based gates tested on 1,000 new questions. Decomposing only when the answer model abstains matches always decomposing with 40% fewer retrieval calls and 30% less compute.
 
 ### Objectives
 
@@ -60,6 +62,14 @@ The project ran in two stages with the same question:
 - **The result is robust:** it holds under the lenient metric, transfers between datasets, and holds in all 300 threshold resamples, with savings of 16–52%.
 - **The answer model is now the bottleneck.** Decomposition turns retrieval errors into reading errors: 379 of the calibrated gate's 720 errors occur with every gold paragraph in context.
 - **Small evaluations overstate effects.** The preliminary 100 questions gave +9 to +14 EM points for decomposition; the next 400 give +1.5 to +3.
+- **The judge's savings are in calls, not compute.** Scoring with the 7B judge costs more than the decompositions it avoids (about 20 against 5.6 TFLOPs per question).
+
+### Follow-up results (7B answer model, 1,000 new questions, pre-registered)
+
+- **The abstention gate** (decompose only when the answer model replies "Insufficient evidence") is non-inferior to always decomposing at a 2-point margin (−0.4 EM points), with 40% fewer retrieval calls, 30% less compute and no judge.
+- **Calibrated OR abstention**, the primary hypothesis, is also non-inferior and saves 28% of retrieval calls, but costs 1.53× the compute of always decomposing.
+- **A threshold refitted for the 7B pipeline did not replicate**, and the 1.5B threshold was not non-inferior, as predicted.
+- **The pooled result does not hold for HotpotQA alone.**
 
 ### Contributions
 
@@ -70,12 +80,12 @@ The project ran in two stages with the same question:
 
 ### Limitations and Future Work
 
-The answer model has 1.5B parameters, the judge is a 4-bit 7B model, and each question is answered from about ten candidate paragraphs rather than an open corpus. Promising next steps are:
+The models are small and 4-bit (1.5B and 7B), and each question is answered from about ten candidate paragraphs rather than an open corpus. Promising next steps are:
 
 - testing the gate on MuSiQue and in open-domain retrieval;
-- pairing it with a stronger answer model, which the error analysis suggests would help most;
+- testing abstention-based gating with larger answer models, and on HotpotQA with more questions;
 - decomposing only the missing hop the judge identifies;
-- reporting cost in tokens and latency as well as calls.
+- measuring latency directly, and trying smaller or cached judges so that judge-based gates save compute as well as calls.
 
 ### Tools and Technologies
 
